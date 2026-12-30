@@ -1,0 +1,52 @@
+{
+  "id": "1985-blitzwing",
+  "character": "Blitzwing",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Ground and Air Commander"
+    ],
+    "universe": [
+      "Ground & Air Commando"
+    ]
+  },
+  "subgroup": "Triple Changers",
+  "tags": [
+    "triple-changer"
+  ],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "MiG-25PD jet",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-blitzwing/948/",
+      "comic_art": "comic_jet.png"
+    },
+    {
+      "category": "tank",
+      "detail": "Type 74 tank",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-blitzwing/948/",
+      "comic_art": "comic_tank.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Destroy first, think later.",
+    "universe": "Destroy first, think later."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 5,
+    "speed": 9,
+    "endurance": 8,
+    "rank": 6,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 7
+  },
+  "first_appearance": "US #29",
+  "comic_background": "#ffffff"
+}

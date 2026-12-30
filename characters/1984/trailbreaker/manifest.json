@@ -1,0 +1,43 @@
+{
+  "id": "1984-trailbreaker",
+  "character": "Trailbreaker",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Defensive Strategist"
+    ],
+    "universe": [
+      "Defensive Strategist"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Toyota Hilux N30 4x4 pickup with truck topper",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-trailbreaker/233/",
+      "comic_art": "comic_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "An Autobot's as good as the fuel in his tank.",
+    "universe": "An Autobot's as good as the fuel in his tank."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 6,
+    "speed": 4,
+    "endurance": 10,
+    "rank": 7,
+    "courage": 9,
+    "firepower": 3,
+    "skill": 7
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff685"
+}

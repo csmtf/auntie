@@ -1,0 +1,43 @@
+{
+  "id": "1985-grimlock",
+  "character": "Grimlock",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Dinobot Commander"
+    ],
+    "universe": [
+      "Dinobot Commander"
+    ]
+  },
+  "subgroup": "Dinobots",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Tyrannosaurus rex",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-grimlock/671/",
+      "comic_art": "comic_dinosaur.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Among the winners, there is no room for the weak.",
+    "universe": "Among the winners, there is no room for the weak."
+  },
+  "specs": {
+    "strength": 10,
+    "intelligence": 7,
+    "speed": 3,
+    "endurance": 10,
+    "rank": 9,
+    "courage": 10,
+    "firepower": 8,
+    "skill": 10
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#a8bf39"
+}

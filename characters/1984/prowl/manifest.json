@@ -1,0 +1,43 @@
+{
+  "id": "1984-prowl",
+  "character": "Prowl",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Military Strategist"
+    ],
+    "universe": [
+      "Military Strategist and Analyst"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Datsun 280ZX police car (Nissan Fairlady Z Turbo, S130)",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-prowl/177/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Logic is the ultimate weapon.",
+    "universe": "Logic is the ultimate weapon."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 9,
+    "speed": 7,
+    "endurance": 9,
+    "rank": 9,
+    "courage": 9,
+    "firepower": 4,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#ffca08"
+}

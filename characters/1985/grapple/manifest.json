@@ -1,0 +1,43 @@
+{
+  "id": "1985-grapple",
+  "character": "Grapple",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Architect"
+    ],
+    "universe": [
+      "Architect"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Mitsubishi Fuso F-Series FT crane truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-grapple/430/",
+      "comic_art": "comic_crane_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Beauty is in everything except war.",
+    "universe": "Beauty is in everything except war."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 8,
+    "speed": 3,
+    "endurance": 4,
+    "rank": 7,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 9
+  },
+  "first_appearance": "US #14",
+  "comic_background": "#fff79a"
+}

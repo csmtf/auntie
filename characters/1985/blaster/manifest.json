@@ -1,0 +1,43 @@
+{
+  "id": "1985-blaster",
+  "character": "Blaster",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Communications"
+    ],
+    "universe": [
+      "Communications"
+    ]
+  },
+  "subgroup": "Autobot Communicator",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Boombox radio and cassette player",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-communicators-blaster/420/",
+      "comic_art": "comic_radio.png"
+    }
+  ],
+  "mottos": {
+    "toy": "When the music is rockin', I'm rollin'.",
+    "universe": "When the music is rockin', I'm rollin'."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 8,
+    "speed": 2,
+    "endurance": 8,
+    "rank": 7,
+    "courage": 9,
+    "firepower": 7,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#a4c075"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1985-swoop",
+  "character": "Swoop",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Dinobot Bombardier"
+    ],
+    "universe": [
+      "Bombardier"
+    ]
+  },
+  "subgroup": "Dinobots",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Pteranodon",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-swoop/658/",
+      "comic_art": "comic_dinosaur.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Fear can hit targets unreachable to bullets.",
+    "universe": "Fear can hit targets unreachable to bullets."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 6,
+    "speed": 8,
+    "endurance": 9,
+    "rank": 5,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 7
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#fff685"
+}

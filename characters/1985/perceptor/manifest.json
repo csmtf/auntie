@@ -1,0 +1,49 @@
+{
+  "id": "1985-perceptor",
+  "character": "Perceptor",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Scientist"
+    ],
+    "universe": [
+      "Scientist"
+    ]
+  },
+  "subgroup": "Autobot Scientist",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microscope",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-perceptor/477/",
+      "comic_art": "comic_microscope.png"
+    },
+    {
+      "category": "tank",
+      "detail": "Tank",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-perceptor/477/"
+    }
+  ],
+  "mottos": {
+    "toy": "One's ultimate truth lies in one's molecular structure.",
+    "universe": "One's ultimate truth lies in one's molecular structure."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 10,
+    "speed": 2,
+    "endurance": 7,
+    "rank": 7,
+    "courage": 8,
+    "firepower": 8,
+    "skill": 10
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#fff66d"
+}

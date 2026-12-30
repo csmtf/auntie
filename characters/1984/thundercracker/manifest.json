@@ -1,0 +1,56 @@
+{
+  "id": "1984-thundercracker",
+  "character": "Thundercracker",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Decepticon Planes",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "F-15C Eagle jet",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-thundercracker/397/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "The deadliest weapon is terror.",
+    "universe": "The deadliest weapon is terror."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 7,
+    "speed": 9,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 8,
+    "firepower": 7,
+    "skill": 7
+  },
+  "specs_as_printed": {
+    "strength": 7,
+    "intelligence": 4,
+    "speed": 9,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 8,
+    "firepower": 7,
+    "skill": 7
+  },
+  "notes": [
+    "Stats corrected. The original cards for Starscream, Skywarp and Thundercracker carried each other's stats. `specs` holds the corrected values and `specs_as_printed` holds what the card shows. Do not change `specs` to match the source."
+  ],
+  "first_appearance": "US #1",
+  "comic_background": "#f7adce"
+}

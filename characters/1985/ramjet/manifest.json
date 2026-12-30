@@ -1,0 +1,43 @@
+{
+  "id": "1985-ramjet",
+  "character": "Ramjet",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Decepticon Planes",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "F-15C jet, modified with delta wings",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-ramjet/743/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "If it flies, crash it!",
+    "universe": "If it flies, crash it."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 5,
+    "speed": 9,
+    "endurance": 9,
+    "rank": 5,
+    "courage": 8,
+    "firepower": 7,
+    "skill": 6
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#f8c0d9"
+}

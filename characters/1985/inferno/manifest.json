@@ -1,0 +1,43 @@
+{
+  "id": "1985-inferno",
+  "character": "Inferno",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Search & Rescue"
+    ],
+    "universe": [
+      "Search & Rescue"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Mitsubishi Fuso F-Series FT fire ladder truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-inferno/462/",
+      "comic_art": "comic_fire_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Where there's smoke, there's me.",
+    "universe": "Where there's smoke, there's me."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 6,
+    "speed": 4,
+    "endurance": 8,
+    "rank": 5,
+    "courage": 9,
+    "firepower": 6,
+    "skill": 6
+  },
+  "first_appearance": "US #67",
+  "comic_background": "#fff79a"
+}

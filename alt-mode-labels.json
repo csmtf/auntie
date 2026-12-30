@@ -1,0 +1,13 @@
+{
+  "car": "Car",
+  "truck": "Truck, van or 4x4",
+  "construction": "Construction vehicle",
+  "tank": "Tank",
+  "aircraft": "Aircraft",
+  "spacecraft": "Spacecraft",
+  "beast": "Beast",
+  "object": "Object",
+  "train": "Train",
+  "watercraft": "Hovercraft",
+  "base": "Rocket base"
+}

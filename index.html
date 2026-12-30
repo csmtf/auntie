@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" data-art="box">
+
+<head>
+  <meta charset="utf-8">
+  <title>AUNTIE MK II</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon-32x32.png">
+</head>
+
+<body>
+  <div class="page">
+    <nav class="strip" aria-label="Site settings">
+      <a class="brand" href="index.html">AUNTIE MK II</a>
+      <div class="settings">
+        <div class="pair" role="group" aria-label="Art for the whole site">
+          <button type="button" id="art-box" class="show-box" aria-pressed="true">Box art</button>
+          <button type="button" id="art-comic" class="show-comic" aria-pressed="false">Comic art</button>
+        </div>
+        <button type="button" id="sound" class="btn" aria-pressed="false">Sound off</button>
+      </div>
+    </nav>
+
+    <div id="roster">
+      <header class="title">
+        <div class="words">
+          <h1>AUNTIE MK II</h1>
+          <p>An interactive database of G1 Transformers, covering 1984 and 1985.</p>
+          <label for="search">Search by name</label>
+          <input id="search" type="search" autocomplete="off">
+        </div>
+      </header>
+      <main>
+        <button type="button" id="phone-filters" class="btn" aria-expanded="false">Filters and sorting</button>
+        <section id="filters" aria-label="Filters">
+          <div class="bar">
+            <div class="set" id="quick" role="group" aria-label="Faction and year">
+              <button type="button" class="btn" data-filter="faction" data-value="Autobot"
+                aria-pressed="false">Autobots</button>
+              <button type="button" class="btn" data-filter="faction" data-value="Decepticon"
+                aria-pressed="false">Decepticons</button>
+              <button type="button" class="btn" data-filter="year" data-value="1984" aria-pressed="false">1984</button>
+              <button type="button" class="btn" data-filter="year" data-value="1985" aria-pressed="false">1985</button>
+            </div>
+            <div class="set" id="tabs" role="group" aria-label="More filters">
+              <button type="button" class="btn" data-panel="subgroup" aria-expanded="false">Subgroup<svg class="chev"
+                  viewBox="0 0 12 8" aria-hidden="true">
+                  <path d="M1 1l5 5 5-5" />
+                </svg></button>
+              <button type="button" class="btn" data-panel="function" aria-expanded="false">Function<svg class="chev"
+                  viewBox="0 0 12 8" aria-hidden="true">
+                  <path d="M1 1l5 5 5-5" />
+                </svg></button>
+              <button type="button" class="btn" data-panel="alt" aria-expanded="false">Alt mode<svg class="chev"
+                  viewBox="0 0 12 8" aria-hidden="true">
+                  <path d="M1 1l5 5 5-5" />
+                </svg></button>
+              <button type="button" class="btn" data-panel="stats" aria-expanded="false">Stats<svg class="chev"
+                  viewBox="0 0 12 8" aria-hidden="true">
+                  <path d="M1 1l5 5 5-5" />
+                </svg></button>
+            </div>
+            <label class="sort" for="sort">Sort by<select id="sort">
+                <option value="name">Name</option>
+                <option value="year">Year</option>
+                <option value="subgroup">Subgroup</option>
+              </select></label>
+          </div>
+          <div id="panel" class="panel" hidden>
+            <div id="find" hidden>
+              <label for="find-fn">Find a function</label>
+              <input id="find-fn" type="search" autocomplete="off">
+              <span id="find-all"></span>
+            </div>
+            <div id="choices"></div>
+          </div>
+        </section>
+        <div class="active">
+          <p id="count" role="status">0 characters</p>
+          <div id="tags" class="set"></div>
+        </div>
+        <div id="grid">
+          <div class="cards">
+          </div>
+        </div>
+      </main>
+      <footer class="sources">
+        <h2>SOURCES</h2>
+        <dl>
+          <div>
+            <dt>Box art and card scans</dt>
+            <dd><a href="https://botchthecrab.com/">Botch the Crab</a></dd>
+          </div>
+          <div>
+            <dt>Long bios and first appearances</dt>
+            <dd><a href="https://www.ntfa.net/universe/english/index.php">NTFA Who’s Who in the Transformers
+                Universe</a></dd>
+          </div>
+          <div>
+            <dt>Tech specs and short bios</dt>
+            <dd><a href="https://www.ntfa.net/ntfa/techspecs/index.php">NTFA Toy Tech Specs</a></dd>
+          </div>
+          <div>
+            <dt>Comic art</dt>
+            <dd>Marvel’s <cite>Transformers Universe</cite></dd>
+          </div>
+          <div>
+            <dt>Subgroups</dt>
+            <dd>Hasbro catalogues, at <a href="https://tfarchive.com/toys/catalogues/generationone_catalogues.php">The
+                Transformers Archive</a></dd>
+          </div>
+          <div>
+            <dt>Alt modes</dt>
+            <dd><a href="https://www.transformerland.com/wiki/transformers/year/1985/">Transformerland</a></dd>
+          </div>
+        </dl>
+        <h2>UPDATES</h2>
+        <dl class="updates">
+          <div>
+            <dt>December 30th, 2026</dt>
+            <dd>Site launched! Includes 73 characters from 1984 and 1985.</dd>
+          </div>
+        </dl>
+        <p>An unofficial fan project, not affiliated with Hasbro or Marvel. Transformers and all related characters, art, and
+          text belong to Hasbro and their respective owners.</p>
+      </footer>
+    </div>
+
+  </div>
+
+  <script type="module" src="sounds.js"></script>
+  <script type="module">
+
+    /* ====================================================================
+       THE ROSTER
+       
+       Everything works the same way:
+         1. A control changes `filters` (or the search box, or the sort).
+         2. It calls update().
+         3. update() redraws the cards, the controls and the tags to match.
+       
+       Sections: 1 Data, 2 Helpers, 3 Cards, 4 Filtering, 5 Panels,
+       6 Function panel, 7 Refreshing the controls, 8 Tags,
+       9 Search, sort and buttons, 10 Art, 11 Start
+       ==================================================================== */
+
+
+    /* ====================================================================
+       1. DATA
+       ==================================================================== */
+
+    // Every character, in one list. build_index.py makes this file from the manifests.
+    const response = await fetch('index.json');
+    const characters = await response.json();
+    characters.sort((a, b) => a.character.localeCompare(b.character));
+
+    // Turns alt mode codes into names people can read: "truck" -> "Truck, van or 4x4".
+    const labelResponse = await fetch('alt-mode-labels.json');
+    const altLabels = await labelResponse.json();
+
+    // The eight stats, in the order they are shown.
+    const specNames = ["strength", "intelligence", "speed", "endurance", "rank", "courage", "firepower", "skill"];
+
+    // What is switched on right now, such as { faction: ['Autobot'], year: ['1984'] }.
+    // An empty list means that filter is off. Each stat gets a list of its own.
+    const filters = { faction: [], year: [], subgroup: [], function: [], alt: [] };
+    for (const spec of specNames) {
+      filters[spec] = [];
+    }
+
+
+    /* ====================================================================
+       2. HELPERS
+       ==================================================================== */
+
+    // "1985-omega-supreme" -> "art/1985/omega-supreme", where make_art.py puts the web copies.
+    function folderFor(id) {
+      const year = id.slice(0, 4);
+      const slug = id.slice(5);
+      return `art/${year}/${slug}`;
+    }
+
+    // "rank" -> "Rank"
+    function capitalize(text) {
+      return text.charAt(0).toUpperCase() + text.slice(1);
+    }
+
+    // Every function a character has, from the toy and from Marvel, without repeats.
+    function functionsOf(c) {
+      return [...new Set([...c.functions.toy, ...(c.functions.universe ?? [])])];
+    }
+
+
+    /* ====================================================================
+       3. CARDS
+       ==================================================================== */
+
+    const cards = document.querySelector('.cards');
+    const sort = document.querySelector('#sort');
+
+    // Clears the grid, then draws one card for each character in the list.
+    function showCards(list) {
+      cards.innerHTML = '';
+
+      for (const character of list) {
+        const folder = folderFor(character.id);
+
+        // Characters with no comic art get one picture with neither class, so it always shows.
+        let pictures = `<img class="thumb" src="${folder}/box_art_cutout-small.webp" alt="" loading="lazy">`;
+        if (character.comic_background) {
+          pictures = `<img class="thumb box" src="${folder}/box_art_cutout-small.webp" alt="" loading="lazy">
+          <img class="thumb comic" src="${folder}/comic_art-small.webp" alt="" loading="lazy">`;
+        }
+
+        // When sorting by a stat, show the number on the card.
+        let score = '';
+        if (specNames.includes(sort.value)) {
+          score = `<div class="score">${character.specs[sort.value]}</div>`;
+        }
+
+        const card = `<a class="card" href="character.html?id=${character.id}">
+        <div class="pic" style="background:${character.comic_background ?? '#fff79a'}">
+          ${pictures}
+        </div>
+        <div class="label"><b>${character.character}</b>${character.factions.join(', ')}, ${character.year}</div>
+        ${score}
+      </a>`;
+
+        cards.insertAdjacentHTML('beforeend', card);
+      }
+
+      const total = characters.length;
+      document.querySelector('#count').textContent =
+        list.length === total ? `${total} characters` : `${list.length} of ${total} characters`;
+    }
+
+
+    /* ====================================================================
+       4. FILTERING
+       Several choices in one filter mean "any of these".
+       Different filters must all match.
+       ==================================================================== */
+
+    const search = document.querySelector('#search');
+
+    // What a character has for each filter. Always a list of text, to match the values on the buttons.
+    // To add a new filter, add a line here and an empty list in `filters`.
+    function valuesFor(c, filter) {
+      if (filter === 'faction') return c.factions;
+      if (filter === 'year') return [String(c.year)];
+      if (filter === 'subgroup') return [c.subgroup];
+      if (filter === 'function') return functionsOf(c);
+      if (filter === 'alt') return c.alt_modes.map((mode) => mode.category);
+      return [String(c.specs[filter])];   // everything else is a stat
+    }
+
+    // Does this character pass the search and every filter? `skip` leaves one filter out.
+    function matches(c, skip) {
+      const query = search.value.trim().toLowerCase();
+      if (!c.character.toLowerCase().includes(query)) return false;
+
+      return Object.keys(filters).every((filter) => {
+        if (filter === skip || filters[filter].length === 0) return true;
+        return valuesFor(c, filter).some((value) => filters[filter].includes(value));
+      });
+    }
+
+    // How many you would get for one option, given all the other filters.
+    // It skips its own filter, because ticking a second subgroup adds results.
+    // `values` is a list, because ticking "Commander" stands for several functions at once.
+    function countFor(filter, values) {
+      return characters.filter((c) => matches(c, filter) && valuesFor(c, filter).some((v) => values.includes(v))).length;
+    }
+
+    // Redraws everything to match `filters`, the search box and the sort.
+    function update() {
+      const results = characters.filter((c) => matches(c));
+
+      // characters is already in name order, so ties stay alphabetical.
+      if (sort.value === 'year') {
+        results.sort((a, b) => a.year - b.year);
+      } else if (sort.value === 'subgroup') {
+        results.sort((a, b) => a.subgroup.localeCompare(b.subgroup));
+      } else if (specNames.includes(sort.value)) {
+        results.sort((a, b) => b.specs[sort.value] - a.specs[sort.value]);   // highest first
+      }
+
+      showCards(results);
+      refreshControls();
+      drawTags();
+    }
+
+    // If all of these values are on, switch them off. Otherwise, switch them all on.
+    function toggle(filter, values) {
+      const allOn = values.every((v) => filters[filter].includes(v));
+      filters[filter] = filters[filter].filter((v) => !values.includes(v));
+      if (!allOn) filters[filter].push(...values);
+      update();
+    }
+
+
+    /* ====================================================================
+       5. PANELS
+       The four drop-downs: Subgroup, Function, Alt mode and Stats.
+       Only one is open at a time, and its contents are drawn when it opens.
+       ==================================================================== */
+
+    let openPanel = '';   // the open panel's name, or nothing
+    const panelButtons = document.querySelectorAll('[data-panel]');
+    const choices = document.querySelector('#choices');
+
+    // One checkbox. refreshControls() fills in its number and its tick.
+    function checkbox(filter, value, text) {
+      return `<label class="check item">
+      <input type="checkbox" data-filter="${filter}" data-value="${value}">
+      <span>${text} (<span class="number"></span>)</span>
+    </label>`;
+    }
+
+    // A checkbox for each subgroup in the data.
+    function subgroupPanel() {
+      const names = [...new Set(characters.map((c) => c.subgroup))].sort();
+      const items = names.map((name) => checkbox('subgroup', name, name));
+      return `<div class="list">${items.join('')}</div>`;
+    }
+
+    // A checkbox for each kind of alt mode.
+    function altPanel() {
+      // Biggest first, then alphabetical.
+      const size = (code) => characters.filter((c) => valuesFor(c, 'alt').includes(code)).length;
+      const codes = Object.keys(altLabels).sort((a, b) => size(b) - size(a) || altLabels[a].localeCompare(altLabels[b]));
+      const items = codes.map((code) => checkbox('alt', code, altLabels[code]));
+      return `<div class="list">${items.join('')}</div>`;
+    }
+
+    // A row for each stat, with buttons from 1 to 10.
+    function statsPanel() {
+      let rows = '';
+
+      for (const spec of specNames) {
+        let buttons = '';
+
+        for (let i = 1; i <= 10; i++) {
+          buttons += `<button type="button" data-filter="${spec}" data-value="${i}">${i}</button>`;
+        }
+
+        rows += `<div class="stat"><b>${capitalize(spec)}</b><div class="ten">${buttons}</div></div>`;
+      }
+
+      return `<div class="stats">${rows}</div>`;
+    }
+
+    // Shows the open panel, or hides the box when nothing is open.
+    function drawPanel() {
+      document.querySelector('#panel').hidden = openPanel === '';
+      for (const button of panelButtons) {
+        button.setAttribute('aria-expanded', button.dataset.panel === openPanel);
+      }
+      document.querySelector('#find').hidden = openPanel !== 'function';
+      const panels = { subgroup: subgroupPanel, function: functionPanel, alt: altPanel, stats: statsPanel };
+      choices.innerHTML = openPanel ? panels[openPanel]() : '';
+      refreshControls();
+    }
+
+    for (const button of panelButtons) {
+      button.addEventListener('click', () => {
+        const name = button.dataset.panel;
+        openPanel = openPanel === name ? '' : name;   // clicking the open one closes it
+        drawPanel();
+      });
+    }
+
+    // The contents are redrawn each time, so these two listen on the box around them.
+    // This one is for the checkboxes...
+    choices.addEventListener('change', (event) => {
+      toggle(event.target.dataset.filter, valuesOf(event.target));
+    });
+
+    // ...and this one is for the stat numbers.
+    choices.addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-filter]');
+      if (!button) return;
+      toggle(button.dataset.filter, [button.dataset.value]);
+    });
+
+
+    /* ====================================================================
+       6. FUNCTION PANEL
+       The same idea, with groups, "Show more" and a search box of its own.
+       ==================================================================== */
+
+    // Functions sharing one of these words sit together under it. Everything else is listed by itself.
+    const groupWords = ['Commander', 'Engineer', 'Leader', 'Security', 'Strategist', 'Transport', 'Warfare', 'Warrior'];
+    const functionNames = [...new Set(characters.flatMap(functionsOf))].sort();
+
+    // Built from the data, such as { Leader: ['Decepticon Leader', 'Leader'] }.
+    const groups = {};
+    for (const word of groupWords) {
+      groups[word] = functionNames.filter((name) => name.split(' ').includes(word));
+    }
+
+    const chevron = '<svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg>';
+    const find = document.querySelector('#find-fn');
+    let showAllFunctions = false;
+
+    // The functions that match what is typed in "Find a function".
+    function foundFunctions() {
+      const query = find.value.trim().toLowerCase();
+      return functionNames.filter((name) => name.toLowerCase().includes(query));
+    }
+
+    // A group's checkbox, its arrow, and the hidden list underneath.
+    function groupItem(word) {
+      const members = groups[word].map((name) => checkbox('function', name, name));
+      return `<div class="item">
+        <div class="row">
+          <label class="check">
+            <input type="checkbox" data-filter="function" data-group="${word}">
+            <span>${word} (<span class="number"></span>)</span>
+          </label>
+          <button type="button" class="more" aria-expanded="false" aria-label="Functions in ${word}">${chevron}</button>
+        </div>
+        <div class="kids" hidden>${members.join('')}</div>
+      </div>`;
+    }
+
+    // The whole panel.
+    function functionPanel() {
+      // While searching, show a plain list with no groups.
+      if (find.value.trim()) {
+        const items = foundFunctions().map((name) => checkbox('function', name, name));
+        return items.length ? `<div class="list">${items.join('')}</div>` : '<p>No function contains that.</p>';
+      }
+
+      const grouped = Object.values(groups).flat();
+      const entries = [
+        ...groupWords.map((word) => ({ text: word, values: groups[word], isGroup: true })),
+        ...functionNames.filter((name) => !grouped.includes(name)).map((name) => ({ text: name, values: [name] })),
+      ];
+      for (const entry of entries) {
+        entry.size = characters.filter((c) => functionsOf(c).some((name) => entry.values.includes(name))).length;
+      }
+      entries.sort((a, b) => b.size - a.size || a.text.localeCompare(b.text));
+
+      // Functions that only one character has start hidden, unless one is ticked.
+      const shown = entries.filter((entry) =>
+        showAllFunctions || entry.size > 1 || entry.values.some((name) => filters.function.includes(name)));
+      const items = shown.map((entry) => (entry.isGroup ? groupItem(entry.text) : checkbox('function', entry.text, entry.text)));
+      const more = showAllFunctions ? 'Show fewer' : `Show ${entries.length - shown.length} more`;
+
+      return `<div class="list">${items.join('')}</div>
+        <button type="button" class="link" id="show-more">${more}</button>`;
+    }
+
+    // "Select all 7", next to the search box.
+    function drawSelectAll() {
+      const box = document.querySelector('#find-all');
+      const names = foundFunctions();
+      if (!find.value.trim() || names.length < 2) {
+        box.innerHTML = '';
+        return;
+      }
+      const allOn = names.every((name) => filters.function.includes(name));
+      box.innerHTML = '<button type="button" class="link"></button>';
+      box.firstChild.textContent = `${allOn ? 'Unselect' : 'Select'} all ${names.length}`;
+    }
+
+    find.addEventListener('input', drawPanel);
+
+    document.querySelector('#find-all').addEventListener('click', (event) => {
+      if (!event.target.closest('button')) return;
+      toggle('function', foundFunctions());
+      document.querySelector('#find-all button').focus();
+    });
+
+    // The little arrows, and "Show more".
+    choices.addEventListener('click', (event) => {
+      const arrow = event.target.closest('.more');
+      if (arrow) {
+        const kids = arrow.closest('.item').querySelector('.kids');
+        kids.hidden = !kids.hidden;
+        arrow.setAttribute('aria-expanded', !kids.hidden);
+      }
+      if (event.target.closest('#show-more')) {
+        showAllFunctions = !showAllFunctions;
+        drawPanel();
+        document.querySelector('#show-more').focus();
+      }
+    });
+
+
+    /* ====================================================================
+       7. REFRESHING THE CONTROLS
+       One place makes every button and checkbox match `filters`,
+       so nothing else has to keep them in step.
+       ==================================================================== */
+
+    // The values a control stands for: one, or a whole group.
+    function valuesOf(option) {
+      return option.dataset.group ? groups[option.dataset.group] : [option.dataset.value];
+    }
+
+    function refreshControls() {
+      for (const button of document.querySelectorAll('#quick [data-filter]')) {
+        button.setAttribute('aria-pressed', filters[button.dataset.filter].includes(button.dataset.value));
+      }
+
+      // The open panel also gets its numbers, and options with no results are greyed out.
+      for (const option of choices.querySelectorAll('[data-filter]')) {
+        const { filter, value } = option.dataset;
+        const values = valuesOf(option);
+        const count = countFor(filter, values);
+        const on = values.every((v) => filters[filter].includes(v));
+        const partlyOn = !on && values.some((v) => filters[filter].includes(v));
+        option.disabled = count === 0 && !on && !partlyOn;   // never lock something that is switched on
+
+        if (option.type === 'checkbox') {
+          option.checked = on;
+          option.indeterminate = partlyOn;   // a dash: some of the group is ticked
+          option.parentElement.querySelector('.number').textContent = count;
+        } else {
+          option.setAttribute('aria-pressed', on);
+          option.setAttribute('aria-label', `${capitalize(filter)} ${value}, ${count} characters`);
+        }
+      }
+
+      drawSelectAll();
+    }
+
+
+    /* ====================================================================
+       8. TAGS
+       The black labels above the cards, and "Clear all".
+       ==================================================================== */
+
+    const tags = document.querySelector('#tags');
+    const cross = '<svg viewBox="0 0 11 11" aria-hidden="true"><path d="M1 1l9 9M10 1l-9 9"/></svg>';
+
+    // `remove` is a function: what should happen when this tag is clicked.
+    function addTag(text, remove) {
+      const tag = document.createElement('button');
+      tag.type = 'button';
+      tag.className = 'tag';
+      tag.textContent = text;
+      tag.setAttribute('aria-label', `Remove filter: ${text}`);
+      tag.insertAdjacentHTML('beforeend', cross);
+      tag.addEventListener('click', () => {
+        remove();
+        update();
+      });
+      tags.append(tag);
+    }
+
+    function clearFilter(filter) {
+      filters[filter] = [];
+    }
+
+    // Draws a tag for everything that is switched on.
+    function drawTags() {
+      tags.innerHTML = '';
+
+      const query = search.value.trim();
+      if (query) addTag(`"${query}"`, () => { search.value = ''; });
+
+      for (const filter of Object.keys(filters)) {
+        if (filters[filter].length === 0) continue;
+
+        if (filter === 'function') {
+          // A whole group gets one tag. Anything else ticked gets its own.
+          let left = filters.function;
+          for (const word of groupWords) {
+            if (groups[word].every((name) => filters.function.includes(name))) {
+              addTag(word, () => { filters.function = filters.function.filter((v) => !groups[word].includes(v)); });
+              left = left.filter((name) => !groups[word].includes(name));
+            }
+          }
+          for (const name of left) {
+            addTag(name, () => { filters.function = filters.function.filter((v) => v !== name); });
+          }
+        } else if (specNames.includes(filter)) {
+          // One tag for each stat, such as "Rank 9 or 10".
+          const numbers = [...filters[filter]].sort((a, b) => a - b).join(' or ');
+          addTag(`${capitalize(filter)} ${numbers}`, () => clearFilter(filter));
+        } else {
+          for (const value of filters[filter]) {
+            const text = filter === 'alt' ? altLabels[value] : value;
+            addTag(text, () => { filters[filter] = filters[filter].filter((v) => v !== value); });
+          }
+        }
+      }
+
+      if (tags.children.length === 0) return;
+
+      const clear = document.createElement('button');
+      clear.type = 'button';
+      clear.className = 'link';
+      clear.id = 'clear-all';   // sounds.js looks for this
+      clear.textContent = 'Clear all';
+      clear.addEventListener('click', () => {
+        search.value = '';
+        Object.keys(filters).forEach(clearFilter);
+        update();
+      });
+      tags.append(clear);
+    }
+
+
+    /* ====================================================================
+       9. SEARCH, SORT AND BUTTONS
+       ==================================================================== */
+
+    search.addEventListener('input', update);
+
+    // Name, Year and Subgroup are in the HTML. This adds the eight stats.
+    for (const spec of specNames) {
+      sort.insertAdjacentHTML('beforeend', `<option value="${spec}">${capitalize(spec)}</option>`);
+    }
+    sort.addEventListener('change', update);
+
+    // Autobots, Decepticons and the years.
+    for (const button of document.querySelectorAll('#quick [data-filter]')) {
+      button.addEventListener('click', () => {
+        toggle(button.dataset.filter, [button.dataset.value]);
+      });
+    }
+
+    // On phones, the filters sit behind one button.
+    const phoneButton = document.querySelector('#phone-filters');
+    phoneButton.addEventListener('click', () => {
+      const open = document.querySelector('#filters').classList.toggle('open');
+      phoneButton.setAttribute('aria-expanded', open);
+    });
+
+
+    /* ====================================================================
+       10. BOX ART OR COMIC ART
+       The choice is one word on the <html> tag. style.css does the hiding.
+       ==================================================================== */
+
+    const comicButtons = document.querySelectorAll('.show-comic');
+    const boxButtons = document.querySelectorAll('.show-box');
+
+    // Switches the page, and highlights the right buttons.
+    function setArt(kind) {
+      document.documentElement.dataset.art = kind;
+      for (const button of comicButtons) {
+        button.setAttribute('aria-pressed', kind === 'comic');
+      }
+      for (const button of boxButtons) {
+        button.setAttribute('aria-pressed', kind === 'box');
+      }
+    }
+
+    // Clicking also saves the choice, so the other pages use it too.
+    for (const button of comicButtons) {
+      button.addEventListener('click', () => {
+        setArt('comic');
+        localStorage.setItem('art', 'comic');
+      });
+    }
+
+    for (const button of boxButtons) {
+      button.addEventListener('click', () => {
+        setArt('box');
+        localStorage.setItem('art', 'box');
+      });
+    }
+
+    // Uses the saved choice, or box art for a first visit.
+    function loadArt() {
+      setArt(localStorage.getItem('art') ?? 'box');
+    }
+
+    // The Back button can bring back an old copy of the page, so check the choice again.
+    addEventListener('pageshow', (event) => {
+      if (event.persisted) loadArt();
+    });
+
+
+    /* ====================================================================
+       11. START
+       ==================================================================== */
+
+    loadArt();
+    update();
+
+  </script>
+</body>
+
+</html>

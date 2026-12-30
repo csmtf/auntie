@@ -1,0 +1,43 @@
+{
+  "id": "1985-powerglide",
+  "character": "Powerglide",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "A-10 Thunderbolt II",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-powerglide/715/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "To stop me, you have to catch me first.",
+    "universe": "To stop me, you have to catch me first."
+  },
+  "specs": {
+    "strength": 3,
+    "intelligence": 7,
+    "speed": 8,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 8,
+    "firepower": 6,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#c7eafd"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1985-shrapnel",
+  "character": "Shrapnel",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Electronic Warfare"
+    ],
+    "universe": [
+      "Electronic Warfare"
+    ]
+  },
+  "subgroup": "Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Stag beetle",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-shrapnel/878/",
+      "comic_art": "comic_insect.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Control electricity and you control the world.",
+    "universe": "Control electricity and you control the world."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 6,
+    "speed": 4,
+    "endurance": 7,
+    "rank": 6,
+    "courage": 6,
+    "firepower": 8,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#f8c0d9"
+}

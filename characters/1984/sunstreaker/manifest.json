@@ -1,0 +1,43 @@
+{
+  "id": "1984-sunstreaker",
+  "character": "Sunstreaker",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Lamborghini Countach LP500S, modified",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-sunstreaker/219/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "They can't beat the best.",
+    "universe": "They can't beat the best."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 6,
+    "speed": 7,
+    "endurance": 8,
+    "rank": 5,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 6
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#cfaf89"
+}

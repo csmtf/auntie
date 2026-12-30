@@ -1,0 +1,43 @@
+{
+  "id": "1985-shockwave",
+  "character": "Shockwave",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Military Operations Commander"
+    ],
+    "universe": [
+      "Military Operations Commander"
+    ]
+  },
+  "subgroup": "Decepticon Military Operations Commander",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Laser pistol",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-shockwave/781/",
+      "comic_art": "comic_pistol.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Clarity of thought before rashness of action.",
+    "universe": "Clarity of thought before rashness of action."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 10,
+    "speed": 7,
+    "endurance": 7,
+    "rank": 9,
+    "courage": 9,
+    "firepower": 9,
+    "skill": 9
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#ffcf8d"
+}

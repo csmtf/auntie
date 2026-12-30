@@ -1,0 +1,43 @@
+{
+  "id": "1985-slag",
+  "character": "Slag",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Flamethrower"
+    ],
+    "universe": [
+      "Flamethrower"
+    ]
+  },
+  "subgroup": "Dinobots",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Triceratops",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-slag/616/",
+      "comic_art": "comic_dinosaur.png"
+    }
+  ],
+  "mottos": {
+    "toy": "I have no need for friends, even less for enemies.",
+    "universe": "I have no need for friends, even less for enemies."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 4,
+    "speed": 3,
+    "endurance": 9,
+    "rank": 4,
+    "courage": 7,
+    "firepower": 8,
+    "skill": 7
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#f59ac3"
+}

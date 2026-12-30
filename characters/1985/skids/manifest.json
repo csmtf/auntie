@@ -1,0 +1,43 @@
+{
+  "id": "1985-skids",
+  "character": "Skids",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Theoretician"
+    ],
+    "universe": [
+      "Theoretician"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Honda City Turbo",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-skids/519/",
+      "comic_art": "comic_van.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Deep down, we are more like than unlike humans.",
+    "universe": "Deep down, we are more like than unlike humans."
+  },
+  "specs": {
+    "strength": 4,
+    "intelligence": 9,
+    "speed": 5,
+    "endurance": 6,
+    "rank": 8,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 7
+  },
+  "first_appearance": "US #14",
+  "comic_background": "#fece7c"
+}

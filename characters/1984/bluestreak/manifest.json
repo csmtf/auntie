@@ -1,0 +1,43 @@
+{
+  "id": "1984-bluestreak",
+  "character": "Bluestreak",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Gunner"
+    ],
+    "universe": [
+      "Gunner"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Datsun 280ZX (Nissan Fairlady Z Turbo, S130)",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-bluestreak/1/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "I never met a Decepticon I didn't dislike.",
+    "universe": "I never met a Decepticon I didn't dislike."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 6,
+    "speed": 7,
+    "endurance": 9,
+    "rank": 5,
+    "courage": 2,
+    "firepower": 9,
+    "skill": 7
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fdbb64"
+}

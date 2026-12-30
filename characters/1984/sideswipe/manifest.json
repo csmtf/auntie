@@ -1,0 +1,43 @@
+{
+  "id": "1984-sideswipe",
+  "character": "Sideswipe",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Lamborghini Countach LP500S Walter Wolf Special",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-sideswipe/204/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "I don't break rules, I bend them - a lot.",
+    "universe": "I don't break rules, I bend them - a lot."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 7,
+    "speed": 7,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 10,
+    "firepower": 3,
+    "skill": 6
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

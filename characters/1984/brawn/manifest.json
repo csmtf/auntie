@@ -1,0 +1,43 @@
+{
+  "id": "1984-brawn",
+  "character": "Brawn",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Demolitions"
+    ],
+    "universe": [
+      "Demolitions"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Generic off-roader resembling a Land Rover Ninety",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-brawn/15/",
+      "comic_art": "comic_4x4.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Might over microchips.",
+    "universe": "Might over microchips."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 3,
+    "speed": 4,
+    "endurance": 9,
+    "rank": 5,
+    "courage": 10,
+    "firepower": 1,
+    "skill": 4
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

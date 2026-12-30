@@ -1,0 +1,43 @@
+{
+  "id": "1984-hound",
+  "character": "Hound",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Scout"
+    ],
+    "universe": [
+      "Scout"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Mitsubishi J59 Jeep",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-hound/51/",
+      "comic_art": "comic_jeep.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Observe everything, remember even more.",
+    "universe": "Observe everything, remember even more."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 8,
+    "speed": 5,
+    "endurance": 7,
+    "rank": 6,
+    "courage": 10,
+    "firepower": 3,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1984-rumble",
+  "character": "Rumble",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Demolitions"
+    ],
+    "universe": [
+      "Demolitions"
+    ]
+  },
+  "subgroup": "Decepticon Mini-Cassettes",
+  "tags": [
+    "cassette"
+  ],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microcassette (Olympus MC60), red",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-rumble/332/",
+      "comic_art": "comic_cassette.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Destroy what's below and what's above will follow.",
+    "universe": "Destroy what's below and what's above will follow."
+  },
+  "specs": {
+    "strength": 2,
+    "intelligence": 5,
+    "speed": 2,
+    "endurance": 9,
+    "rank": 5,
+    "courage": 7,
+    "firepower": 9,
+    "skill": 5
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fdbb64"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1985-mixmaster",
+  "character": "Mixmaster",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Materials Fabrication"
+    ],
+    "universe": [
+      "Materials Fabrication"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Generic cement mixer truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-mixmaster-6-/807/",
+      "comic_art": "comic_mixer_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "How strong the steel, how quick the conquest.",
+    "universe": "How strong the steel, how quick the contest."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 6,
+    "speed": 3,
+    "endurance": 8,
+    "rank": 4,
+    "courage": 6,
+    "firepower": 7,
+    "skill": 9
+  },
+  "first_appearance": "US #10",
+  "comic_background": "#ffca08"
+}

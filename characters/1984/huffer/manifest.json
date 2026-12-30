@@ -1,0 +1,43 @@
+{
+  "id": "1984-huffer",
+  "character": "Huffer",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Construction Engineer"
+    ],
+    "universe": [
+      "Construction Engineer"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Generic semi truck cab",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-huffer/67/",
+      "comic_art": "comic_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Molecular structure is the key to success.",
+    "universe": "Molecular structure is the key to success."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 8,
+    "speed": 5,
+    "endurance": 7,
+    "rank": 6,
+    "courage": 8,
+    "firepower": 1,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

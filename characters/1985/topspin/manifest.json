@@ -1,0 +1,43 @@
+{
+  "id": "1985-topspin",
+  "character": "Topspin",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Land & Sea Assault"
+    ],
+    "universe": [
+      "Land & Sea Assault"
+    ]
+  },
+  "subgroup": "Jumpstarters",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "Cybertronian jet",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-jumpstarters-topspin/685/",
+      "comic_art": "comic_vehicle.png"
+    }
+  ],
+  "mottos": {
+    "toy": "The thrill is in the journey.",
+    "universe": "The thrill is in the journey."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 6,
+    "speed": 8,
+    "endurance": 5,
+    "rank": 6,
+    "courage": 10,
+    "firepower": 9,
+    "skill": 8
+  },
+  "first_appearance": null,
+  "comic_background": "#ffca08"
+}

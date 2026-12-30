@@ -1,0 +1,43 @@
+{
+  "id": "1984-mirage",
+  "character": "Mirage",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Spy"
+    ],
+    "universe": [
+      "Counter-Intelligence"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Ligier JS11 Formula One car",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-mirage/137/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Who and what I am I hide from the enemy.",
+    "universe": "Who and what I am I hide from the enemy."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 9,
+    "speed": 7,
+    "endurance": 5,
+    "rank": 7,
+    "courage": 5,
+    "firepower": 6,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

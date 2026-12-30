@@ -1,0 +1,43 @@
+{
+  "id": "1985-scrapper",
+  "character": "Scrapper",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Construction Engineer"
+    ],
+    "universe": [
+      "Construction Engineer"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Generic front-end loader",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-scrapper-3-/825/",
+      "comic_art": "comic_loader.png"
+    }
+  ],
+  "mottos": {
+    "toy": "My work is a monument to - and of - my enemies.",
+    "universe": "My work is a monument to - and of - my enemies."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 8,
+    "speed": 4,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 5,
+    "firepower": 3,
+    "skill": 9
+  },
+  "first_appearance": "US #10",
+  "comic_background": "#ffcf8d"
+}

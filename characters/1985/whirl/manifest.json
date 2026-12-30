@@ -1,0 +1,39 @@
+{
+  "id": "1985-whirl",
+  "character": "Whirl",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Aerial Assault"
+    ],
+    "universe": []
+  },
+  "subgroup": "Autobot Deluxe Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "Fictional attack helicopter resembling an AH-1 Cobra",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-deluxe-vehicles-whirl/602/"
+    }
+  ],
+  "mottos": {
+    "toy": "If used logically, madness makes a great weapon.",
+    "universe": null
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 8,
+    "speed": 8,
+    "endurance": 8,
+    "rank": 6,
+    "courage": 9,
+    "firepower": 8,
+    "skill": 8
+  },
+  "first_appearance": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1985-warpath",
+  "character": "Warpath",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "tank",
+      "detail": "M551 Sheridan tank",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-warpath/723/",
+      "comic_art": "comic_tank.png"
+    }
+  ],
+  "mottos": {
+    "toy": "A good shot is worth more than a good intention.",
+    "universe": "A good shot is worth more than a good intention."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 5,
+    "speed": 2,
+    "endurance": 8,
+    "rank": 5,
+    "courage": 9,
+    "firepower": 7,
+    "skill": 10
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#fff66d"
+}

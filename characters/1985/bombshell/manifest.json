@@ -1,0 +1,45 @@
+{
+  "id": "1985-bombshell",
+  "character": "Bombshell",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Psychological Warfare"
+    ],
+    "universe": [
+      "Psychological Warfare"
+    ]
+  },
+  "subgroup": "Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Weevil",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-bombshell/856/",
+      "comic_art": "comic_insect.png"
+    }
+  ],
+  "mottos": {
+    "toy": "The mind is my playpen.",
+    "universe": "The mind is my playpen!"
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 8,
+    "speed": 4,
+    "endurance": 5,
+    "rank": 6,
+    "courage": 5,
+    "firepower": 6,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#fff66d"
+}

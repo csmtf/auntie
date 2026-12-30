@@ -1,0 +1,52 @@
+{
+  "id": "1985-astrotrain",
+  "character": "Astrotrain",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Military Transport"
+    ],
+    "universe": [
+      "Military Transport"
+    ]
+  },
+  "subgroup": "Triple Changers",
+  "tags": [
+    "triple-changer"
+  ],
+  "alt_modes": [
+    {
+      "category": "spacecraft",
+      "detail": "Space Shuttle orbiter",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-astrotrain/937/",
+      "comic_art": "comic_shuttle.png"
+    },
+    {
+      "category": "train",
+      "detail": "JNR Class D51 steam locomotive",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-astrotrain/937/",
+      "comic_art": "comic_train.png"
+    }
+  ],
+  "mottos": {
+    "toy": "In confusion there is opportunity.",
+    "universe": "In confusion there is opportunity."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 7,
+    "speed": 10,
+    "endurance": 7,
+    "rank": 6,
+    "courage": 7,
+    "firepower": 6,
+    "skill": 8
+  },
+  "first_appearance": "US #29",
+  "comic_background": "#fff66d"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1984-buzzsaw",
+  "character": "Buzzsaw",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Spy"
+    ],
+    "universe": [
+      "Reconnaissance"
+    ]
+  },
+  "subgroup": "Decepticon Communicator",
+  "tags": [
+    "cassette"
+  ],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microcassette (Olympus MC60), gold",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-buzzsaw/268/",
+      "comic_art": "comic_cassette.png"
+    }
+  ],
+  "mottos": {
+    "toy": "My bite is worse than my bark.",
+    "universe": "My bite is worse than my bark."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 8,
+    "speed": 8,
+    "endurance": 4,
+    "rank": 6,
+    "courage": 7,
+    "firepower": 4,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#f8c0d9"
+}

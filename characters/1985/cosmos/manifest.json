@@ -1,0 +1,45 @@
+{
+  "id": "1985-cosmos",
+  "character": "Cosmos",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Reconnaissance",
+      "Communications"
+    ],
+    "universe": [
+      "Reconnaissance",
+      "Communications"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "spacecraft",
+      "detail": "1950s-style flying saucer",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-cosmos/711/",
+      "comic_art": "comic_saucer.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Reach for the stars, but never leave your friends.",
+    "universe": "Reach for the stars, but never leave your friends."
+  },
+  "specs": {
+    "strength": 2,
+    "intelligence": 8,
+    "speed": 10,
+    "endurance": 6,
+    "rank": 6,
+    "courage": 7,
+    "firepower": 6,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#ffffff"
+}

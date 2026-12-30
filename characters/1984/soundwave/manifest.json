@@ -1,0 +1,43 @@
+{
+  "id": "1984-soundwave",
+  "character": "Soundwave",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Communications"
+    ],
+    "universe": [
+      "Communications"
+    ]
+  },
+  "subgroup": "Decepticon Communicator",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microcassette player",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-communicators-soundwave/361/",
+      "comic_art": "comic_cassette_player.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Cries and screams are music to my ears.",
+    "universe": "Cries and screams are music to my ears."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 9,
+    "speed": 2,
+    "endurance": 6,
+    "rank": 8,
+    "courage": 5,
+    "firepower": 6,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fabfb7"
+}

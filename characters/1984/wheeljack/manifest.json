@@ -1,0 +1,43 @@
+{
+  "id": "1984-wheeljack",
+  "character": "Wheeljack",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Mechanical Engineer"
+    ],
+    "universe": [
+      "Mechanical Engineer"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Lancia Stratos Turbo Group 5 race car",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-wheeljack/248/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Never do what your enemy expects you to do.",
+    "universe": "Never do what your enemy expects you to do."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 9,
+    "speed": 7,
+    "endurance": 5,
+    "rank": 8,
+    "courage": 9,
+    "firepower": 7,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#ffca08"
+}

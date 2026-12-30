@@ -1,0 +1,43 @@
+{
+  "id": "1984-bumblebee",
+  "character": "Bumblebee",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Espionage"
+    ],
+    "universe": [
+      "Espionage"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Volkswagen Beetle",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-bumblebee/19/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "The least likely can be the most dangerous.",
+    "universe": "The least likely can be the most dangerous."
+  },
+  "specs": {
+    "strength": 2,
+    "intelligence": 8,
+    "speed": 4,
+    "endurance": 7,
+    "rank": 7,
+    "courage": 10,
+    "firepower": 1,
+    "skill": 7
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#c8c5e2"
+}

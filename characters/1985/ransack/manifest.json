@@ -1,0 +1,41 @@
+{
+  "id": "1985-ransack",
+  "character": "Ransack",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": []
+  },
+  "subgroup": "Deluxe Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Locust",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-ransack/913/"
+    }
+  ],
+  "mottos": {
+    "toy": "The sight of ruin only makes me crave more.",
+    "universe": null
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 5,
+    "speed": 3,
+    "endurance": 8,
+    "rank": 5,
+    "courage": 9,
+    "firepower": 9,
+    "skill": 5
+  },
+  "first_appearance": null
+}

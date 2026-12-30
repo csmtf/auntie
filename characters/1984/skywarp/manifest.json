@@ -1,0 +1,56 @@
+{
+  "id": "1984-skywarp",
+  "character": "Skywarp",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Decepticon Planes",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "F-15C Eagle jet",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-skywarp/339/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Strike when the enemy isn't looking.",
+    "universe": "Strike when the enemy isn't looking."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 4,
+    "speed": 9,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 8,
+    "firepower": 7,
+    "skill": 7
+  },
+  "notes": [
+    "Stats corrected. The original cards for Starscream, Skywarp and Thundercracker carried each other's stats. `specs` holds the corrected values and `specs_as_printed` holds what the card shows. Do not change `specs` to match the source."
+  ],
+  "specs_as_printed": {
+    "strength": 7,
+    "intelligence": 9,
+    "speed": 10,
+    "endurance": 7,
+    "rank": 9,
+    "courage": 9,
+    "firepower": 8,
+    "skill": 8
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#f8c0d9"
+}

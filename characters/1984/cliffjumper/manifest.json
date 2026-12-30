@@ -1,0 +1,43 @@
+{
+  "id": "1984-cliffjumper",
+  "character": "Cliffjumper",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Porsche 924 Carrera GT",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-cliffjumper/32/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Strike first, strike fast, strike hard.",
+    "universe": "Strike first, strike fast, strike hard."
+  },
+  "specs": {
+    "strength": 4,
+    "intelligence": 4,
+    "speed": 7,
+    "endurance": 4,
+    "rank": 5,
+    "courage": 10,
+    "firepower": 7,
+    "skill": 5
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

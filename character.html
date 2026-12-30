@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-art="box">
+
+<head>
+  <meta charset="utf-8">
+  <title>AUNTIE MK II</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon-32x32.png">
+</head>
+
+<body>
+  <div class="page">
+    <nav class="strip" aria-label="Site settings">
+      <a class="brand" href="index.html">AUNTIE MK II</a>
+      <div class="settings">
+        <div class="pair" role="group" aria-label="Art for the whole site">
+          <button type="button" id="art-box" class="show-box" aria-pressed="true">Box art</button>
+          <button type="button" id="art-comic" class="show-comic" aria-pressed="false">Comic art</button>
+        </div>
+        <button type="button" id="sound" class="btn" aria-pressed="false">Sound off</button>
+      </div>
+    </nav>
+
+    <nav class="turn" aria-label="Characters">
+      <a class="btn" id="prev" href="index.html">Previous</a>
+      <p><span id="position"></span><a href="index.html">Back to all characters</a></p>
+      <a class="btn" id="next" href="index.html">Next</a>
+    </nav>
+    <!-- Hidden until the script has filled it in, so nobody sees it half empty. -->
+    <!-- The class Autobot or Decepticon sets the bar colour; the shade is comic_background -->
+    <main class="who Autobot" style="--shade:#fff79a; visibility:hidden">
+      <div class="head">
+        <h1></h1>
+        <div class="facts">
+          <div><b>Allegiance:</b> <span id="allegiance"></span></div>
+          <div><b>Function:</b> <span id="function"></span></div>
+          <div><b>Subgroup:</b> <span id="subgroup"></span></div>
+          <div><b>First released:</b> <span id="year"></span></div>
+          <div id="appearance-line"><b>First appearance:</b> <span id="first_appearance"></span></div>
+          <div id="vehicle-line"><b id="vehicle-label">Alt mode:</b> <span id="vehicle"></span></div>
+          <div id="combines-line" hidden><b>Combines into:</b> <a id="combines"></a></div>
+        </div>
+
+        <p class="motto"><b id="toy-label" hidden>Toy:</b> <span id="toy-motto"></span></p>
+        <p class="motto" id="universe-line" hidden><b>Marvel:</b> <span id="universe-motto"></span></p>
+
+        <section class="short">
+          <h2>SHORT BIO</h2>
+        </section>
+      </div>
+      <div class="art">
+        <div class="arttabs" role="group" aria-label="Artwork">
+          <button type="button" class="show-box" aria-pressed="true">Box art</button>
+          <button type="button" class="show-comic" aria-pressed="false">Comic art</button>
+        </div>
+        <div class="frame">
+          <img class="box">
+          <img class="comic" alt="comic robot art">
+        </div>
+      </div>
+      <div class="specwrap">
+        <div class="arttabs" id="spec-tabs" role="group" aria-label="Tech specs version" hidden>
+          <button type="button" id="show-corrected" aria-pressed="true">Corrected*</button>
+          <button type="button" id="show-printed" aria-pressed="false">As printed</button>
+        </div>
+        <section class="specs">
+          <h2>TECH SPECS</h2>
+        </section>
+      </div>
+      <p class="footnote" id="spec-note" hidden></p>
+      <!-- Only shows when data-art on the html tag is "comic" -->
+      <section class="wide comic">
+        <h2 id="alt-heading">ALT MODE</h2>
+        <div class="boxes">
+        </div>
+      </section>
+      <section class="wide" id="team-section" hidden>
+        <h2>TEAM</h2>
+        <div class="team"></div>
+      </section>
+      <section class="wide" id="long-bio">
+        <h2>LONG BIO</h2>
+        <div class="long"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="sounds.js"></script>
+  <script type="module">
+
+    /* ====================================================================
+       THE CHARACTER PAGE
+       
+       One page for every character. The address says which one:
+         character.html?id=1985-omega-supreme
+       
+       The HTML above is an empty form. This script finds the character,
+       fills in each part, and hides the parts that character does not have.
+       
+       Sections: 1 Data, 2 Helpers, 3 Name and colours, 4 Facts, 5 Mottos,
+       6 Bios, 7 Art, 8 Alt mode drawings, 9 Team, 10 Tech specs,
+       11 Previous and next, 12 Show the page
+       ==================================================================== */
+
+
+    /* ====================================================================
+       1. DATA
+       ==================================================================== */
+
+    // Everyone, in the same order as the roster. build_index.py makes this file from the manifests.
+    const response = await fetch('index.json');
+    const everyone = await response.json();
+    everyone.sort((a, b) => a.character.localeCompare(b.character));
+
+    // Which character is this? With no id in the address, use Bumblebee.
+    const id = new URLSearchParams(location.search).get('id') ?? '1984-bumblebee';
+    const character = everyone.find((c) => c.id === id);
+
+    // If the id is wrong, go back to the roster instead of showing an empty page.
+    if (!character) {
+      location.replace('index.html');
+      throw new Error(`There is no character with the id "${id}"`);
+    }
+
+
+    /* ====================================================================
+       2. HELPERS
+       ==================================================================== */
+
+    // "1985-omega-supreme" -> "characters/1985/omega-supreme"
+    function folderFor(id) {
+      const year = id.slice(0, 4);
+      const slug = id.slice(5);
+      return `characters/${year}/${slug}`;
+    }
+
+    // The same, for the web copies of the pictures. make_art.py makes these.
+    function artFor(id) {
+      return folderFor(id).replace('characters/', 'art/');
+    }
+
+    // "shoulders and head" -> "Shoulders and head"
+    function capitalize(text) {
+      return text.charAt(0).toUpperCase() + text.slice(1);
+    }
+
+    // Puts text into the element with this id.
+    function setText(id, text) {
+      document.querySelector(`#${id}`).textContent = text;
+    }
+
+    // Hides or shows the element with this id.
+    function hide(id) {
+      document.querySelector(`#${id}`).hidden = true;
+    }
+
+    function show(id) {
+      document.querySelector(`#${id}`).hidden = false;
+    }
+
+    // Where this character's bios are, and where the pictures are.
+    const folder = folderFor(id);
+    const artFolder = artFor(id);
+
+
+    /* ====================================================================
+       3. NAME AND COLOURS
+       ==================================================================== */
+
+    const heading = document.querySelector('h1');
+    heading.textContent = character.character;
+    document.title = `${character.character} - AUNTIE MK II`;
+
+    // The faction sets the colour of the stat bars. The shade is the background from the
+    // Marvel profile page, or the usual yellow for characters who never had one.
+    const main = document.querySelector('main');
+    main.classList.replace('Autobot', character.factions[0]);
+    main.style.setProperty('--shade', character.comic_background ?? '#fff79a');
+
+    // Shrinks a long name, such as Thundercracker, until it fits its column.
+    function fitName() {
+      heading.style.fontSize = '';   // back to the normal size first
+      const room = heading.clientWidth;
+      const needed = heading.scrollWidth;
+      if (needed > room) {
+        const size = parseFloat(getComputedStyle(heading).fontSize);
+        heading.style.fontSize = `${Math.floor(size * room / needed)}px`;
+      }
+    }
+    fitName();
+    document.fonts.ready.then(fitName);      // again once the font has loaded
+    addEventListener('resize', fitName);     // and if the window changes size
+
+
+    /* ====================================================================
+       4. FACTS
+       ==================================================================== */
+
+    setText('allegiance', character.factions.join(', '));
+    setText('subgroup', character.subgroup);
+    setText('year', character.year);
+
+    // Function: show both only if the toy and Marvel disagree.
+    const toyFn = character.functions.toy.join(', ');
+    const uniFn = (character.functions.universe ?? []).join(', ');
+    if (uniFn && uniFn !== toyFn) {
+      setText('function', `${toyFn} (Toy), ${uniFn} (Marvel)`);
+    } else {
+      setText('function', toyFn);
+    }
+
+    // First appearance: some characters have none.
+    if (character.first_appearance) {
+      setText('first_appearance', character.first_appearance);
+    } else {
+      hide('appearance-line');
+    }
+
+    // Alt modes: there can be two, or none for a combined form.
+    if (character.alt_modes.length > 0) {
+      const modes = character.alt_modes.map((mode) => `${mode.detail} (${mode.category})`);
+      setText('vehicle', modes.join(', '));
+      if (modes.length > 1) {
+        setText('vehicle-label', 'Alt modes:');
+      }
+    } else {
+      hide('vehicle-line');
+    }
+
+    // Combines into: only the combined form lists its members, so look for whoever lists this one.
+    const combined = everyone.find((c) => c.components && c.components.some((part) => part.id === id));
+    if (combined) {
+      const link = document.querySelector('#combines');
+      link.href = `character.html?id=${combined.id}`;
+      link.textContent = combined.character;
+      show('combines-line');
+    }
+
+
+    /* ====================================================================
+       5. MOTTOS
+       Show both, with labels, only if they are different.
+       ==================================================================== */
+
+    const { toy, universe } = character.mottos;
+    setText('toy-motto', `"${toy}"`);
+
+    if (universe && universe !== toy) {
+      setText('universe-motto', `"${universe}"`);
+      show('universe-line');
+      show('toy-label');
+    }
+
+
+    /* ====================================================================
+       6. BIOS
+       Both are text files. Paragraphs are separated by a blank line.
+       ==================================================================== */
+
+    // Short bio: the last paragraph of the toy bio. The ones above it repeat the facts and the motto.
+    const toyResponse = await fetch(`${folder}/toy_bio.txt`);
+    const toyBio = await toyResponse.text();
+    const shortBio = toyBio.trim().split(/\n\s*\n/).at(-1);
+    document.querySelector('.short').insertAdjacentHTML('beforeend', `<p>${shortBio}</p>`);
+
+    // Long bio: everything from "Profile:" onwards, with the labels in bold.
+    // Characters with no Marvel profile have no file, so the section is hidden.
+    const uniResponse = await fetch(`${folder}/universe_bio.txt`);
+
+    if (uniResponse.ok) {
+      const uniBio = await uniResponse.text();
+      const paragraphs = uniBio.trim().split(/\n\s*\n/);
+      const start = paragraphs.findIndex((p) => p.startsWith('Profile:'));
+      const labels = ['Profile:', 'Abilities:', 'Weaknesses:'];
+
+      for (const paragraph of paragraphs.slice(start)) {
+        let html = paragraph;
+        for (const label of labels) {
+          if (paragraph.startsWith(label)) {
+            html = paragraph.replace(label, `<b>${label}</b>`);
+          }
+        }
+        document.querySelector('.long').insertAdjacentHTML('beforeend', `<p>${html}</p>`);
+      }
+    } else {
+      hide('long-bio');
+    }
+
+
+    /* ====================================================================
+       7. ART
+       The choice is one word on the <html> tag. style.css does the hiding.
+       ==================================================================== */
+
+    const boxArt = document.querySelector('.frame .box');
+    boxArt.src = `${artFolder}/box_art_cutout.webp`;
+    boxArt.alt = `${character.character} box art`;
+
+    const comicButtons = document.querySelectorAll('.show-comic');
+    const boxButtons = document.querySelectorAll('.show-box');
+
+    if (character.comic_background) {
+      const comicArt = document.querySelector('.frame .comic');
+      comicArt.src = `${artFolder}/comic_art.webp`;
+      comicArt.alt = `${character.character} comic robot art`;
+    } else {
+      // No comic art, so there is nothing to switch to.
+      for (const button of comicButtons) {
+        button.hidden = true;
+      }
+    }
+
+    // Switches the page, and highlights the right buttons.
+    function setArt(kind) {
+      document.documentElement.dataset.art = kind;
+      for (const button of comicButtons) {
+        button.setAttribute('aria-pressed', kind === 'comic');
+      }
+      for (const button of boxButtons) {
+        button.setAttribute('aria-pressed', kind === 'box');
+      }
+    }
+
+    // Clicking also saves the choice, so the other pages use it too.
+    for (const button of comicButtons) {
+      button.addEventListener('click', () => {
+        setArt('comic');
+        localStorage.setItem('art', 'comic');
+      });
+    }
+
+    for (const button of boxButtons) {
+      button.addEventListener('click', () => {
+        setArt('box');
+        localStorage.setItem('art', 'box');
+
+      });
+    }
+
+    // Uses the saved choice, or box art for a first visit.
+    function loadArt() {
+      if (character.comic_background) {
+        setArt(localStorage.getItem('art') ?? 'box');
+      } else {
+        setArt('box');   // nothing is saved, so the visitor's choice comes back on the next page
+      }
+    }
+    loadArt();
+
+    // The Back button can bring back an old copy of the page, so check the choice again.
+    addEventListener('pageshow', (event) => {
+      if (event.persisted) loadArt();
+    });
+
+
+    /* ====================================================================
+       8. ALT MODE DRAWINGS
+       These are comic drawings, so the section only shows with comic art.
+       ==================================================================== */
+
+    const boxes = document.querySelector('.boxes');
+
+    for (const mode of character.alt_modes) {
+      if (mode.comic_art) {
+        const file = mode.comic_art.replace('.png', '.webp');   // the manifest names the original
+        const box = `<div class="box-alt"><img src="${artFolder}/${file}" alt="${character.character} as a ${mode.detail}"></div>`;
+        boxes.insertAdjacentHTML('beforeend', box);
+      }
+    }
+
+    // No drawings: hide the section. More than one: make the heading plural.
+    if (boxes.children.length === 0) {
+      document.querySelector('section.comic').hidden = true;
+    } else if (boxes.children.length > 1) {
+      setText('alt-heading', 'ALT MODES');
+    }
+
+
+    /* ====================================================================
+       9. TEAM
+       Only combined forms, such as Devastator, have components.
+       ==================================================================== */
+
+    if (character.components) {
+      for (const component of character.components) {
+        const member = everyone.find((c) => c.id === component.id);
+        const memberFolder = artFor(component.id);
+
+        const card = `<a class="mate" href="character.html?id=${member.id}">
+          <div class="pic" style="background:${member.comic_background}">
+            <img class="thumb box" src="${memberFolder}/box_art_cutout-small.webp" alt="">
+            <img class="thumb comic" src="${memberFolder}/comic_art-small.webp" alt="">
+          </div>
+          <div class="label"><b>${member.character}</b>${capitalize(component.part)}</div>
+        </a>`;
+
+        document.querySelector('.team').insertAdjacentHTML('beforeend', card);
+      }
+      show('team-section');
+    }
+
+
+    /* ====================================================================
+       10. TECH SPECS
+       ==================================================================== */
+
+    // The eight stats, in the order they are shown.
+    const specNames = ["strength", "intelligence", "speed", "endurance", "rank", "courage", "firepower", "skill"];
+    const specsSection = document.querySelector('.specs');
+
+    // Clears any old rows, then draws one for each stat. The number also sets the width of the bar.
+    function drawSpecs(specs) {
+      for (const old of specsSection.querySelectorAll('.spec')) {
+        old.remove();
+      }
+      for (const name of specNames) {
+        const row = `<div class="spec"><div><span>${capitalize(name)}</span><span>${specs[name]}</span></div><div class="meter"><i style="width:${specs[name] * 10}%"></i></div></div>`;
+        specsSection.insertAdjacentHTML('beforeend', row);
+      }
+    }
+
+    drawSpecs(character.specs);
+
+    // Three jets had each other's stats printed on their cards. `specs` holds the corrected
+    // numbers and `specs_as_printed` holds the card's, so those pages get two tabs and a note.
+    const printed = character.specs_as_printed;
+
+    if (printed) {
+      const correctedTab = document.querySelector('#show-corrected');
+      const printedTab = document.querySelector('#show-printed');
+
+      function showSpecs(usePrinted) {
+        drawSpecs(usePrinted ? printed : character.specs);
+        correctedTab.setAttribute('aria-pressed', !usePrinted);
+        printedTab.setAttribute('aria-pressed', usePrinted);
+      }
+
+      correctedTab.addEventListener('click', () => showSpecs(false));
+      printedTab.addEventListener('click', () => showSpecs(true));
+      document.querySelector('#spec-tabs').hidden = false;
+
+      // Whose stats are on the card? Look for the character whose real stats match all eight.
+      const owner = everyone.find((c) => c.id !== id && specNames.every((name) => c.specs[name] === printed[name]));
+      const whose = owner ? `${owner.character}’s stats` : 'the wrong stats';
+      const note = document.querySelector('#spec-note');
+      note.textContent = `* ${character.character}’s card is believed to have been printed with ${whose} by mistake.`;
+      note.hidden = false;
+    }
+
+
+    /* ====================================================================
+       11. PREVIOUS AND NEXT
+       ==================================================================== */
+
+    const position = everyone.indexOf(character);
+    const previous = everyone.at(position - 1);                // before the first is -1, which means the last
+    const next = everyone[(position + 1) % everyone.length];   // after the last goes back to 0
+
+    setText('position', `${position + 1} of ${everyone.length} · `);
+
+    const prevLink = document.querySelector('#prev');
+    prevLink.href = `character.html?id=${previous.id}`;
+    prevLink.textContent = `Previous: ${previous.character}`;
+
+    const nextLink = document.querySelector('#next');
+    nextLink.href = `character.html?id=${next.id}`;
+    nextLink.textContent = `Next: ${next.character}`;
+
+
+    /* ====================================================================
+       12. SHOW THE PAGE
+       If anything above fails, this never runs and the page stays blank.
+       An empty character page means: check the console.
+       ==================================================================== */
+
+    main.style.visibility = 'visible';
+
+  </script>
+
+</body>
+
+</html>

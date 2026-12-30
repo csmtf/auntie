@@ -1,0 +1,4 @@
+.DS_Store
+characters/**/*.jpg
+characters/**/*.png
+characters/**/*.webp

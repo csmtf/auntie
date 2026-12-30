@@ -1,0 +1,45 @@
+{
+  "id": "1984-laserbeak",
+  "character": "Laserbeak",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Interrogation"
+    ],
+    "universe": [
+      "Interrogation"
+    ]
+  },
+  "subgroup": "Decepticon Mini-Cassettes",
+  "tags": [
+    "cassette"
+  ],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microcassette (Olympus MC60), black and silver",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-laserbeak/282/",
+      "comic_art": "comic_cassette.png"
+    }
+  ],
+  "mottos": {
+    "toy": "The only point I like in Autobots: melting point.",
+    "universe": "The only point I like in Autobots: melting point."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 6,
+    "speed": 8,
+    "endurance": 5,
+    "rank": 6,
+    "courage": 2,
+    "firepower": 8,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1985-sludge",
+  "character": "Sludge",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Jungle Warrior",
+      "Demolitions"
+    ],
+    "universe": [
+      "Jungle Warrior",
+      "Demolitions"
+    ]
+  },
+  "subgroup": "Dinobots",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Apatosaurus (Brontosaurus)",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-sludge/630/",
+      "comic_art": "comic_dinosaur.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Stomp your enemy, crush him under your feet.",
+    "universe": "Stomp your enemy, crush him under your feet."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 3,
+    "speed": 2,
+    "endurance": 10,
+    "rank": 4,
+    "courage": 9,
+    "firepower": 1,
+    "skill": 5
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#f8c0d9"
+}

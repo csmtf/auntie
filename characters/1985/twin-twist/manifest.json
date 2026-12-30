@@ -1,0 +1,42 @@
+{
+  "id": "1985-twin-twist",
+  "character": "Twin Twist",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Demolitions"
+    ],
+    "universe": [
+      "Demolitions"
+    ]
+  },
+  "subgroup": "Jumpstarters",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "tank",
+      "detail": "Cybertronian drill tank",
+      "source": "collectors-guide",
+      "comic_art": "comic_drill_tank.png"
+    }
+  ],
+  "mottos": {
+    "toy": "War is wherever I want it to be.",
+    "universe": "War is wherever I want it to be."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 4,
+    "speed": 7,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 9,
+    "firepower": 7,
+    "skill": 6
+  },
+  "first_appearance": null,
+  "comic_background": "#f8c0d9"
+}

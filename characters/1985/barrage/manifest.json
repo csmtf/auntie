@@ -1,0 +1,41 @@
+{
+  "id": "1985-barrage",
+  "character": "Barrage",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Gunner"
+    ],
+    "universe": []
+  },
+  "subgroup": "Deluxe Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Japanese rhinoceros beetle",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-barrage/889/"
+    }
+  ],
+  "mottos": {
+    "toy": "Nothing left standing means nothing left to change.",
+    "universe": null
+  },
+  "specs": {
+    "strength": 3,
+    "intelligence": 8,
+    "speed": 3,
+    "endurance": 7,
+    "rank": 5,
+    "courage": 10,
+    "firepower": 9,
+    "skill": 8
+  },
+  "first_appearance": null
+}

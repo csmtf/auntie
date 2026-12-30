@@ -1,0 +1,43 @@
+{
+  "id": "1985-long-haul",
+  "character": "Long Haul",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Transport"
+    ],
+    "universe": [
+      "Transport"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Hitachi DH321 haul truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-long-haul-5-/813/",
+      "comic_art": "comic_haul_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "A battle front is only as good as its supply line.",
+    "universe": "A battle front is only as good as its supply line."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 5,
+    "speed": 2,
+    "endurance": 9,
+    "rank": 4,
+    "courage": 8,
+    "firepower": 7,
+    "skill": 4
+  },
+  "first_appearance": "US #10",
+  "comic_background": "#ffca08"
+}

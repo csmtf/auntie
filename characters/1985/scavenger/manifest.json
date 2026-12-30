@@ -1,0 +1,43 @@
+{
+  "id": "1985-scavenger",
+  "character": "Scavenger",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Mining & Salvage"
+    ],
+    "universe": [
+      "Mining & Salvage"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Generic excavator",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-scavenger-2-/819/",
+      "comic_art": "comic_excavator.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Everything is worth something, even me.",
+    "universe": "Everything is worth something, even me."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 2,
+    "speed": 3,
+    "endurance": 6,
+    "rank": 4,
+    "courage": 9,
+    "firepower": 6,
+    "skill": 7
+  },
+  "first_appearance": "US #10",
+  "comic_background": "#ffcf8d"
+}

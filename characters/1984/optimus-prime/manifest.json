@@ -1,0 +1,45 @@
+{
+  "id": "1984-optimus-prime",
+  "character": "Optimus Prime",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Commander"
+    ],
+    "universe": [
+      "Autobot Leader"
+    ]
+  },
+  "subgroup": "Autobot Commander",
+  "tags": [
+    "leader"
+  ],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Freightliner FLA 8664 semi truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-leaders-optimus-prime/158/",
+      "comic_art": "comic_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Freedom is the right of all sentient beings.",
+    "universe": "Freedom is the right of all sentient beings."
+  },
+  "specs": {
+    "strength": 10,
+    "intelligence": 10,
+    "speed": 8,
+    "endurance": 10,
+    "rank": 10,
+    "courage": 10,
+    "firepower": 8,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

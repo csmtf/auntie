@@ -1,0 +1,45 @@
+{
+  "id": "1984-frenzy",
+  "character": "Frenzy",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Decepticon Mini-Cassettes",
+  "tags": [
+    "cassette"
+  ],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Microcassette (Olympus MC60), blue",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-frenzy/275/",
+      "comic_art": "comic_cassette.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Sow panic and surrender will bloom.",
+    "universe": "Sow panic and surrender will bloom!"
+  },
+  "specs": {
+    "strength": 3,
+    "intelligence": 5,
+    "speed": 3,
+    "endurance": 6,
+    "rank": 5,
+    "courage": 10,
+    "firepower": 9,
+    "skill": 6
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#a5b16f"
+}

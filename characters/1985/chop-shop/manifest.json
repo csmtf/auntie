@@ -1,0 +1,41 @@
+{
+  "id": "1985-chop-shop",
+  "character": "Chop Shop",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Thief"
+    ],
+    "universe": []
+  },
+  "subgroup": "Deluxe Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Stag beetle",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-chop-shop/901/"
+    }
+  ],
+  "mottos": {
+    "toy": "I take no prisoners, just spare parts.",
+    "universe": null
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 8,
+    "speed": 4,
+    "endurance": 5,
+    "rank": 6,
+    "courage": 7,
+    "firepower": 6,
+    "skill": 10
+  },
+  "first_appearance": null
+}

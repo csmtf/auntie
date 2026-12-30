@@ -1,0 +1,43 @@
+{
+  "id": "1985-snarl",
+  "character": "Snarl",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Desert Warrior"
+    ],
+    "universe": [
+      "Desert Warrior"
+    ]
+  },
+  "subgroup": "Dinobots",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Stegosaurus",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-snarl/644/",
+      "comic_art": "comic_dinosaur.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Only in war is there happiness.",
+    "universe": "Only in war is there happiness."
+  },
+  "specs": {
+    "strength": 9,
+    "intelligence": 6,
+    "speed": 3,
+    "endurance": 9,
+    "rank": 4,
+    "courage": 8,
+    "firepower": 1,
+    "skill": 4
+  },
+  "first_appearance": "US #4",
+  "comic_background": "#abe1fb"
+}

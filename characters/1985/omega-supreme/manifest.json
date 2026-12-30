@@ -1,0 +1,48 @@
+{
+  "id": "1985-omega-supreme",
+  "character": "Omega Supreme",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Defense Base"
+    ],
+    "universe": [
+      "Defense Base"
+    ]
+  },
+  "subgroup": "Autobot Defense Base",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "base",
+      "detail": "Rocket launch base",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-bases-omega-supreme/548/"
+    },
+    {
+      "category": "tank",
+      "detail": "Sci-fi tank",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-bases-omega-supreme/548/"
+    }
+  ],
+  "mottos": {
+    "toy": "Unyielding resolve has no conqueror.",
+    "universe": "Unyielding resolve has no conqueror."
+  },
+  "specs": {
+    "strength": 10,
+    "intelligence": 5,
+    "speed": 3,
+    "endurance": 10,
+    "rank": 7,
+    "courage": 10,
+    "firepower": 10,
+    "skill": 6
+  },
+  "first_appearance": "US #19",
+  "comic_background": "#c7eafd"
+}

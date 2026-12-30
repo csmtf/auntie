@@ -1,0 +1,43 @@
+{
+  "id": "1985-jetfire",
+  "character": "Jetfire",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Air Guardian"
+    ],
+    "universe": [
+      "Air Guardian"
+    ]
+  },
+  "subgroup": "Autobot Air Guardian",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "VF-1S Super Valkyrie jet (from Macross)",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-jetfire/97/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Among mysteries of science lies the key to victory.",
+    "universe": "Among the mysteries of science lies the key to victory."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 10,
+    "speed": 10,
+    "endurance": 4,
+    "rank": 10,
+    "courage": 9,
+    "firepower": 7,
+    "skill": 9
+  },
+  "first_appearance": "US #11",
+  "comic_background": "#fff79a"
+}

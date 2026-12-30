@@ -1,0 +1,43 @@
+{
+  "id": "1985-beachcomber",
+  "character": "Beachcomber",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Geologist"
+    ],
+    "universe": [
+      "Geologist"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Dune buggy (Chenowth FAV)",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-beachcomber/707/",
+      "comic_art": "comic_buggy.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Know the conflict within before facing the conflict without.",
+    "universe": "Know the conflict within before facing the conflict without."
+  },
+  "specs": {
+    "strength": 3,
+    "intelligence": 9,
+    "speed": 5,
+    "endurance": 9,
+    "rank": 6,
+    "courage": 6,
+    "firepower": 1,
+    "skill": 10
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#fff66d"
+}

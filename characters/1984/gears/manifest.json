@@ -1,0 +1,45 @@
+{
+  "id": "1984-gears",
+  "character": "Gears",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Transport",
+      "Reconnaissance"
+    ],
+    "universe": [
+      "Transport",
+      "Reconnaissance"
+    ]
+  },
+  "subgroup": "Autobot Mini Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Generic 4WD pickup truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-gears/47/",
+      "comic_art": "comic_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Nobody wins a war - somebody loses.",
+    "universe": "Earth stinks, but Decepticons stink worse."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 7,
+    "speed": 6,
+    "endurance": 8,
+    "rank": 6,
+    "courage": 9,
+    "firepower": 1,
+    "skill": 7
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#feba4d"
+}

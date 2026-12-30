@@ -1,0 +1,43 @@
+{
+  "id": "1985-hoist",
+  "character": "Hoist",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Maintenance"
+    ],
+    "universe": [
+      "Maintenance"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Toyota Hilux N30 4x4 tow truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-hoist/444/",
+      "comic_art": "comic_tow_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "You have to be rolling before you can be fighting.",
+    "universe": "You have to be rolling before you can be fighting."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 6,
+    "speed": 3,
+    "endurance": 7,
+    "rank": 4,
+    "courage": 8,
+    "firepower": 6,
+    "skill": 9
+  },
+  "first_appearance": "US #14",
+  "comic_background": "#fff79a"
+}

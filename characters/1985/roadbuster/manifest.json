@@ -1,0 +1,39 @@
+{
+  "id": "1985-roadbuster",
+  "character": "Roadbuster",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Ground Assault Commander"
+    ],
+    "universe": []
+  },
+  "subgroup": "Autobot Deluxe Vehicles",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Open-top off-road vehicle",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-deluxe-vehicles-roadbuster/578/"
+    }
+  ],
+  "mottos": {
+    "toy": "War is a dirty business... and I'm as dirty as they come.",
+    "universe": null
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 7,
+    "speed": 5,
+    "endurance": 9,
+    "rank": 8,
+    "courage": 10,
+    "firepower": 6,
+    "skill": 7
+  },
+  "first_appearance": null
+}

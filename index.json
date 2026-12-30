@@ -1,0 +1,3239 @@
+[
+  {
+    "id": "1984-bluestreak",
+    "character": "Bluestreak",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Gunner"
+      ],
+      "universe": [
+        "Gunner"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Datsun 280ZX (Nissan Fairlady Z Turbo, S130)",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-bluestreak/1/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "I never met a Decepticon I didn't dislike.",
+      "universe": "I never met a Decepticon I didn't dislike."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 6,
+      "speed": 7,
+      "endurance": 9,
+      "rank": 5,
+      "courage": 2,
+      "firepower": 9,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fdbb64"
+  },
+  {
+    "id": "1984-brawn",
+    "character": "Brawn",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Demolitions"
+      ],
+      "universe": [
+        "Demolitions"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Generic off-roader resembling a Land Rover Ninety",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-brawn/15/",
+        "comic_art": "comic_4x4.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Might over microchips.",
+      "universe": "Might over microchips."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 3,
+      "speed": 4,
+      "endurance": 9,
+      "rank": 5,
+      "courage": 10,
+      "firepower": 1,
+      "skill": 4
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-bumblebee",
+    "character": "Bumblebee",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Espionage"
+      ],
+      "universe": [
+        "Espionage"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Volkswagen Beetle",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-bumblebee/19/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "The least likely can be the most dangerous.",
+      "universe": "The least likely can be the most dangerous."
+    },
+    "specs": {
+      "strength": 2,
+      "intelligence": 8,
+      "speed": 4,
+      "endurance": 7,
+      "rank": 7,
+      "courage": 10,
+      "firepower": 1,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#c8c5e2"
+  },
+  {
+    "id": "1984-buzzsaw",
+    "character": "Buzzsaw",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Spy"
+      ],
+      "universe": [
+        "Reconnaissance"
+      ]
+    },
+    "subgroup": "Decepticon Communicator",
+    "tags": [
+      "cassette"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette (Olympus MC60), gold",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-buzzsaw/268/",
+        "comic_art": "comic_cassette.png"
+      }
+    ],
+    "mottos": {
+      "toy": "My bite is worse than my bark.",
+      "universe": "My bite is worse than my bark."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 8,
+      "speed": 8,
+      "endurance": 4,
+      "rank": 6,
+      "courage": 7,
+      "firepower": 4,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1984-cliffjumper",
+    "character": "Cliffjumper",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Porsche 924 Carrera GT",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-cliffjumper/32/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Strike first, strike fast, strike hard.",
+      "universe": "Strike first, strike fast, strike hard."
+    },
+    "specs": {
+      "strength": 4,
+      "intelligence": 4,
+      "speed": 7,
+      "endurance": 4,
+      "rank": 5,
+      "courage": 10,
+      "firepower": 7,
+      "skill": 5
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-frenzy",
+    "character": "Frenzy",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Mini-Cassettes",
+    "tags": [
+      "cassette"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette (Olympus MC60), blue",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-frenzy/275/",
+        "comic_art": "comic_cassette.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Sow panic and surrender will bloom.",
+      "universe": "Sow panic and surrender will bloom!"
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 5,
+      "speed": 3,
+      "endurance": 6,
+      "rank": 5,
+      "courage": 10,
+      "firepower": 9,
+      "skill": 6
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#a5b16f"
+  },
+  {
+    "id": "1984-gears",
+    "character": "Gears",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Transport",
+        "Reconnaissance"
+      ],
+      "universe": [
+        "Transport",
+        "Reconnaissance"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Generic 4WD pickup truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-gears/47/",
+        "comic_art": "comic_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Nobody wins a war - somebody loses.",
+      "universe": "Earth stinks, but Decepticons stink worse."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 7,
+      "speed": 6,
+      "endurance": 8,
+      "rank": 6,
+      "courage": 9,
+      "firepower": 1,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#feba4d"
+  },
+  {
+    "id": "1984-hound",
+    "character": "Hound",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Scout"
+      ],
+      "universe": [
+        "Scout"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Mitsubishi J59 Jeep",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-hound/51/",
+        "comic_art": "comic_jeep.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Observe everything, remember even more.",
+      "universe": "Observe everything, remember even more."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 8,
+      "speed": 5,
+      "endurance": 7,
+      "rank": 6,
+      "courage": 10,
+      "firepower": 3,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-huffer",
+    "character": "Huffer",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Construction Engineer"
+      ],
+      "universe": [
+        "Construction Engineer"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Generic semi truck cab",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-huffer/67/",
+        "comic_art": "comic_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Molecular structure is the key to success.",
+      "universe": "Molecular structure is the key to success."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 8,
+      "speed": 5,
+      "endurance": 7,
+      "rank": 6,
+      "courage": 8,
+      "firepower": 1,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-ironhide",
+    "character": "Ironhide",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Security"
+      ],
+      "universe": [
+        "Security"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Nissan Cherry Vanette C120 van",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-ironhide/71/",
+        "comic_art": "comic_van.png"
+      }
+    ],
+    "mottos": {
+      "toy": "High tech circuitry is no replacement for guts.",
+      "universe": "High tech circuitry is no replacement for guts."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 7,
+      "speed": 3,
+      "endurance": 9,
+      "rank": 7,
+      "courage": 10,
+      "firepower": 7,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-jazz",
+    "character": "Jazz",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Special Operations Agent"
+      ],
+      "universe": [
+        "Special Operations",
+        "Saboteur"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Porsche 935 Turbo",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-jazz/84/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Do it with style or don't bother doing it.",
+      "universe": "Do it with style or don't bother doing it."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 9,
+      "speed": 7,
+      "endurance": 7,
+      "rank": 8,
+      "courage": 9,
+      "firepower": 5,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-laserbeak",
+    "character": "Laserbeak",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Interrogation"
+      ],
+      "universe": [
+        "Interrogation"
+      ]
+    },
+    "subgroup": "Decepticon Mini-Cassettes",
+    "tags": [
+      "cassette"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette (Olympus MC60), black and silver",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-laserbeak/282/",
+        "comic_art": "comic_cassette.png"
+      }
+    ],
+    "mottos": {
+      "toy": "The only point I like in Autobots: melting point.",
+      "universe": "The only point I like in Autobots: melting point."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 6,
+      "speed": 8,
+      "endurance": 5,
+      "rank": 6,
+      "courage": 2,
+      "firepower": 8,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-megatron",
+    "character": "Megatron",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Leader"
+      ],
+      "universe": [
+        "Decepticon Leader"
+      ]
+    },
+    "subgroup": "Decepticon Leader",
+    "tags": [
+      "leader"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Walther P38 pistol",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-leaders-megatron/289/",
+        "comic_art": "comic_pistol.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Peace through tyranny.",
+      "universe": "Everything is fodder."
+    },
+    "specs": {
+      "strength": 10,
+      "intelligence": 10,
+      "speed": 4,
+      "endurance": 8,
+      "rank": 10,
+      "courage": 9,
+      "firepower": 10,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1984-mirage",
+    "character": "Mirage",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Spy"
+      ],
+      "universe": [
+        "Counter-Intelligence"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Ligier JS11 Formula One car",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-mirage/137/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Who and what I am I hide from the enemy.",
+      "universe": "Who and what I am I hide from the enemy."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 9,
+      "speed": 7,
+      "endurance": 5,
+      "rank": 7,
+      "courage": 5,
+      "firepower": 6,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-optimus-prime",
+    "character": "Optimus Prime",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Commander"
+      ],
+      "universe": [
+        "Autobot Leader"
+      ]
+    },
+    "subgroup": "Autobot Commander",
+    "tags": [
+      "leader"
+    ],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Freightliner FLA 8664 semi truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-leaders-optimus-prime/158/",
+        "comic_art": "comic_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Freedom is the right of all sentient beings.",
+      "universe": "Freedom is the right of all sentient beings."
+    },
+    "specs": {
+      "strength": 10,
+      "intelligence": 10,
+      "speed": 8,
+      "endurance": 10,
+      "rank": 10,
+      "courage": 10,
+      "firepower": 8,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-prowl",
+    "character": "Prowl",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Military Strategist"
+      ],
+      "universe": [
+        "Military Strategist and Analyst"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Datsun 280ZX police car (Nissan Fairlady Z Turbo, S130)",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-prowl/177/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Logic is the ultimate weapon.",
+      "universe": "Logic is the ultimate weapon."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 9,
+      "speed": 7,
+      "endurance": 9,
+      "rank": 9,
+      "courage": 9,
+      "firepower": 4,
+      "skill": 9
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1984-ratchet",
+    "character": "Ratchet",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Medic"
+      ],
+      "universe": [
+        "Medic"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Nissan Cherry Vanette C120 ambulance",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-ratchet/191/",
+        "comic_art": "comic_ambulance.png"
+      }
+    ],
+    "mottos": {
+      "toy": "You break it, I'll remake it.",
+      "universe": "You break it, I'll remake it."
+    },
+    "specs": {
+      "strength": 4,
+      "intelligence": 8,
+      "speed": 4,
+      "endurance": 5,
+      "rank": 7,
+      "courage": 8,
+      "firepower": 3,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-ravage",
+    "character": "Ravage",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Saboteur"
+      ],
+      "universe": [
+        "Saboteur"
+      ]
+    },
+    "subgroup": "Decepticon Mini-Cassettes",
+    "tags": [
+      "cassette"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette (Olympus MC60), black and silver",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-ravage/308/",
+        "comic_art": "comic_cassette.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Today's Autobots are tomorrow's scrap metal.",
+      "universe": "Today's Autobots are tomorrow's scrap metal."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 8,
+      "speed": 5,
+      "endurance": 6,
+      "rank": 7,
+      "courage": 4,
+      "firepower": 7,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-rumble",
+    "character": "Rumble",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Demolitions"
+      ],
+      "universe": [
+        "Demolitions"
+      ]
+    },
+    "subgroup": "Decepticon Mini-Cassettes",
+    "tags": [
+      "cassette"
+    ],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette (Olympus MC60), red",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-cassettes-rumble/332/",
+        "comic_art": "comic_cassette.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Destroy what's below and what's above will follow.",
+      "universe": "Destroy what's below and what's above will follow."
+    },
+    "specs": {
+      "strength": 2,
+      "intelligence": 5,
+      "speed": 2,
+      "endurance": 9,
+      "rank": 5,
+      "courage": 7,
+      "firepower": 9,
+      "skill": 5
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fdbb64"
+  },
+  {
+    "id": "1984-sideswipe",
+    "character": "Sideswipe",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Lamborghini Countach LP500S Walter Wolf Special",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-sideswipe/204/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "I don't break rules, I bend them - a lot.",
+      "universe": "I don't break rules, I bend them - a lot."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 7,
+      "speed": 7,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 10,
+      "firepower": 3,
+      "skill": 6
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1984-skywarp",
+    "character": "Skywarp",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C Eagle jet",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-skywarp/339/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Strike when the enemy isn't looking.",
+      "universe": "Strike when the enemy isn't looking."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 4,
+      "speed": 9,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 7
+    },
+    "notes": [
+      "Stats corrected. The original cards for Starscream, Skywarp and Thundercracker carried each other's stats. `specs` holds the corrected values and `specs_as_printed` holds what the card shows. Do not change `specs` to match the source."
+    ],
+    "specs_as_printed": {
+      "strength": 7,
+      "intelligence": 9,
+      "speed": 10,
+      "endurance": 7,
+      "rank": 9,
+      "courage": 9,
+      "firepower": 8,
+      "skill": 8
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1984-soundwave",
+    "character": "Soundwave",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Communications"
+      ],
+      "universe": [
+        "Communications"
+      ]
+    },
+    "subgroup": "Decepticon Communicator",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microcassette player",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-communicators-soundwave/361/",
+        "comic_art": "comic_cassette_player.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Cries and screams are music to my ears.",
+      "universe": "Cries and screams are music to my ears."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 9,
+      "speed": 2,
+      "endurance": 6,
+      "rank": 8,
+      "courage": 5,
+      "firepower": 6,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fabfb7"
+  },
+  {
+    "id": "1984-starscream",
+    "character": "Starscream",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Air Commander"
+      ],
+      "universe": [
+        "Decepticon Aerospace Commander"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C Eagle jet",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-starscream/375/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Conquest is made of the ashes of one's enemies.",
+      "universe": "Conquest is made of the ashes of one's enemies."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 9,
+      "speed": 10,
+      "endurance": 7,
+      "rank": 9,
+      "courage": 9,
+      "firepower": 8,
+      "skill": 8
+    },
+    "notes": [
+      "Stats corrected. The original cards for Starscream, Skywarp and Thundercracker carried each other's stats. `specs` holds the corrected values and `specs_as_printed` holds what the card shows. Do not change `specs` to match the source."
+    ],
+    "specs_as_printed": {
+      "strength": 7,
+      "intelligence": 7,
+      "speed": 9,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fffac2"
+  },
+  {
+    "id": "1984-sunstreaker",
+    "character": "Sunstreaker",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Lamborghini Countach LP500S, modified",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-sunstreaker/219/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "They can't beat the best.",
+      "universe": "They can't beat the best."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 6,
+      "speed": 7,
+      "endurance": 8,
+      "rank": 5,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 6
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#cfaf89"
+  },
+  {
+    "id": "1984-thundercracker",
+    "character": "Thundercracker",
+    "year": 1984,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C Eagle jet",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-thundercracker/397/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "The deadliest weapon is terror.",
+      "universe": "The deadliest weapon is terror."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 7,
+      "speed": 9,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 7
+    },
+    "specs_as_printed": {
+      "strength": 7,
+      "intelligence": 4,
+      "speed": 9,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 7
+    },
+    "notes": [
+      "Stats corrected. The original cards for Starscream, Skywarp and Thundercracker carried each other's stats. `specs` holds the corrected values and `specs_as_printed` holds what the card shows. Do not change `specs` to match the source."
+    ],
+    "first_appearance": "US #1",
+    "comic_background": "#f7adce"
+  },
+  {
+    "id": "1984-trailbreaker",
+    "character": "Trailbreaker",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Defensive Strategist"
+      ],
+      "universe": [
+        "Defensive Strategist"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Toyota Hilux N30 4x4 pickup with truck topper",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-trailbreaker/233/",
+        "comic_art": "comic_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "An Autobot's as good as the fuel in his tank.",
+      "universe": "An Autobot's as good as the fuel in his tank."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 6,
+      "speed": 4,
+      "endurance": 10,
+      "rank": 7,
+      "courage": 9,
+      "firepower": 3,
+      "skill": 7
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff685"
+  },
+  {
+    "id": "1984-wheeljack",
+    "character": "Wheeljack",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Mechanical Engineer"
+      ],
+      "universe": [
+        "Mechanical Engineer"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Lancia Stratos Turbo Group 5 race car",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-wheeljack/248/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Never do what your enemy expects you to do.",
+      "universe": "Never do what your enemy expects you to do."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 9,
+      "speed": 7,
+      "endurance": 5,
+      "rank": 8,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 10
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1984-windcharger",
+    "character": "Windcharger",
+    "year": 1984,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "1982 Pontiac Firebird Trans Am",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-windcharger/264/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Quick action equals quick victory.",
+      "universe": "Quick action equals quick victory."
+    },
+    "specs": {
+      "strength": 4,
+      "intelligence": 6,
+      "speed": 8,
+      "endurance": 4,
+      "rank": 5,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 6
+    },
+    "first_appearance": "US #1",
+    "comic_background": "#fff685"
+  },
+  {
+    "id": "1985-astrotrain",
+    "character": "Astrotrain",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Military Transport"
+      ],
+      "universe": [
+        "Military Transport"
+      ]
+    },
+    "subgroup": "Triple Changers",
+    "tags": [
+      "triple-changer"
+    ],
+    "alt_modes": [
+      {
+        "category": "spacecraft",
+        "detail": "Space Shuttle orbiter",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-astrotrain/937/",
+        "comic_art": "comic_shuttle.png"
+      },
+      {
+        "category": "train",
+        "detail": "JNR Class D51 steam locomotive",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-astrotrain/937/",
+        "comic_art": "comic_train.png"
+      }
+    ],
+    "mottos": {
+      "toy": "In confusion there is opportunity.",
+      "universe": "In confusion there is opportunity."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 7,
+      "speed": 10,
+      "endurance": 7,
+      "rank": 6,
+      "courage": 7,
+      "firepower": 6,
+      "skill": 8
+    },
+    "first_appearance": "US #29",
+    "comic_background": "#fff66d"
+  },
+  {
+    "id": "1985-barrage",
+    "character": "Barrage",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Gunner"
+      ],
+      "universe": []
+    },
+    "subgroup": "Deluxe Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Japanese rhinoceros beetle",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-barrage/889/"
+      }
+    ],
+    "mottos": {
+      "toy": "Nothing left standing means nothing left to change.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 8,
+      "speed": 3,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 10,
+      "firepower": 9,
+      "skill": 8
+    },
+    "first_appearance": null
+  },
+  {
+    "id": "1985-beachcomber",
+    "character": "Beachcomber",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Geologist"
+      ],
+      "universe": [
+        "Geologist"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Dune buggy (Chenowth FAV)",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-beachcomber/707/",
+        "comic_art": "comic_buggy.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Know the conflict within before facing the conflict without.",
+      "universe": "Know the conflict within before facing the conflict without."
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 9,
+      "speed": 5,
+      "endurance": 9,
+      "rank": 6,
+      "courage": 6,
+      "firepower": 1,
+      "skill": 10
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff66d"
+  },
+  {
+    "id": "1985-blaster",
+    "character": "Blaster",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Communications"
+      ],
+      "universe": [
+        "Communications"
+      ]
+    },
+    "subgroup": "Autobot Communicator",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Boombox radio and cassette player",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-communicators-blaster/420/",
+        "comic_art": "comic_radio.png"
+      }
+    ],
+    "mottos": {
+      "toy": "When the music is rockin', I'm rollin'.",
+      "universe": "When the music is rockin', I'm rollin'."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 8,
+      "speed": 2,
+      "endurance": 8,
+      "rank": 7,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#a4c075"
+  },
+  {
+    "id": "1985-blitzwing",
+    "character": "Blitzwing",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Ground and Air Commander"
+      ],
+      "universe": [
+        "Ground & Air Commando"
+      ]
+    },
+    "subgroup": "Triple Changers",
+    "tags": [
+      "triple-changer"
+    ],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "MiG-25PD jet",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-blitzwing/948/",
+        "comic_art": "comic_jet.png"
+      },
+      {
+        "category": "tank",
+        "detail": "Type 74 tank",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-triple-changers-blitzwing/948/",
+        "comic_art": "comic_tank.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Destroy first, think later.",
+      "universe": "Destroy first, think later."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 5,
+      "speed": 9,
+      "endurance": 8,
+      "rank": 6,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 7
+    },
+    "first_appearance": "US #29",
+    "comic_background": "#ffffff"
+  },
+  {
+    "id": "1985-bombshell",
+    "character": "Bombshell",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Psychological Warfare"
+      ],
+      "universe": [
+        "Psychological Warfare"
+      ]
+    },
+    "subgroup": "Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Weevil",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-bombshell/856/",
+        "comic_art": "comic_insect.png"
+      }
+    ],
+    "mottos": {
+      "toy": "The mind is my playpen.",
+      "universe": "The mind is my playpen!"
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 8,
+      "speed": 4,
+      "endurance": 5,
+      "rank": 6,
+      "courage": 5,
+      "firepower": 6,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff66d"
+  },
+  {
+    "id": "1985-bonecrusher",
+    "character": "Bonecrusher",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Demolitions"
+      ],
+      "universe": [
+        "Demolitions"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Generic bulldozer",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-bonecrusher-1-/795/",
+        "comic_art": "comic_bulldozer.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Hit it till it stands no taller than dust.",
+      "universe": "Hit it till it stands no taller than the dust."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 3,
+      "speed": 2,
+      "endurance": 9,
+      "rank": 4,
+      "courage": 8,
+      "firepower": 6,
+      "skill": 6
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#fffac2"
+  },
+  {
+    "id": "1985-chop-shop",
+    "character": "Chop Shop",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Thief"
+      ],
+      "universe": []
+    },
+    "subgroup": "Deluxe Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Stag beetle",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-chop-shop/901/"
+      }
+    ],
+    "mottos": {
+      "toy": "I take no prisoners, just spare parts.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 8,
+      "speed": 4,
+      "endurance": 5,
+      "rank": 6,
+      "courage": 7,
+      "firepower": 6,
+      "skill": 10
+    },
+    "first_appearance": null
+  },
+  {
+    "id": "1985-cosmos",
+    "character": "Cosmos",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Reconnaissance",
+        "Communications"
+      ],
+      "universe": [
+        "Reconnaissance",
+        "Communications"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "spacecraft",
+        "detail": "1950s-style flying saucer",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-cosmos/711/",
+        "comic_art": "comic_saucer.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Reach for the stars, but never leave your friends.",
+      "universe": "Reach for the stars, but never leave your friends."
+    },
+    "specs": {
+      "strength": 2,
+      "intelligence": 8,
+      "speed": 10,
+      "endurance": 6,
+      "rank": 6,
+      "courage": 7,
+      "firepower": 6,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#ffffff"
+  },
+  {
+    "id": "1985-devastator",
+    "character": "Devastator",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [
+      "combiner"
+    ],
+    "alt_modes": [],
+    "mottos": {
+      "toy": "Thinking and winning do not mix.",
+      "universe": "Thinking and winning do not mix."
+    },
+    "specs": {
+      "strength": 10,
+      "intelligence": 2,
+      "speed": 1,
+      "endurance": 9,
+      "rank": 6,
+      "courage": 10,
+      "firepower": 8,
+      "skill": 4
+    },
+    "components": [
+      {
+        "id": "1985-hook",
+        "part": "shoulders and head"
+      },
+      {
+        "id": "1985-long-haul",
+        "part": "torso"
+      },
+      {
+        "id": "1985-scavenger",
+        "part": "right arm"
+      },
+      {
+        "id": "1985-bonecrusher",
+        "part": "left arm"
+      },
+      {
+        "id": "1985-scrapper",
+        "part": "right leg and part of torso"
+      },
+      {
+        "id": "1985-mixmaster",
+        "part": "left leg"
+      }
+    ],
+    "first_appearance": "US #10",
+    "comic_background": "#ffc466"
+  },
+  {
+    "id": "1985-dirge",
+    "character": "Dirge",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C jet, modified with cropped delta wings",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-dirge/727/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Fear is the element that unites all losers.",
+      "universe": "Fear is the element that unites all losers."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 8,
+      "speed": 8,
+      "endurance": 6,
+      "rank": 5,
+      "courage": 4,
+      "firepower": 8,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff54e"
+  },
+  {
+    "id": "1985-grapple",
+    "character": "Grapple",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Architect"
+      ],
+      "universe": [
+        "Architect"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Mitsubishi Fuso F-Series FT crane truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-grapple/430/",
+        "comic_art": "comic_crane_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Beauty is in everything except war.",
+      "universe": "Beauty is in everything except war."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 8,
+      "speed": 3,
+      "endurance": 4,
+      "rank": 7,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 9
+    },
+    "first_appearance": "US #14",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1985-grimlock",
+    "character": "Grimlock",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Dinobot Commander"
+      ],
+      "universe": [
+        "Dinobot Commander"
+      ]
+    },
+    "subgroup": "Dinobots",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Tyrannosaurus rex",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-grimlock/671/",
+        "comic_art": "comic_dinosaur.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Among the winners, there is no room for the weak.",
+      "universe": "Among the winners, there is no room for the weak."
+    },
+    "specs": {
+      "strength": 10,
+      "intelligence": 7,
+      "speed": 3,
+      "endurance": 10,
+      "rank": 9,
+      "courage": 10,
+      "firepower": 8,
+      "skill": 10
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#a8bf39"
+  },
+  {
+    "id": "1985-hoist",
+    "character": "Hoist",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Maintenance"
+      ],
+      "universe": [
+        "Maintenance"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Toyota Hilux N30 4x4 tow truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-hoist/444/",
+        "comic_art": "comic_tow_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "You have to be rolling before you can be fighting.",
+      "universe": "You have to be rolling before you can be fighting."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 6,
+      "speed": 3,
+      "endurance": 7,
+      "rank": 4,
+      "courage": 8,
+      "firepower": 6,
+      "skill": 9
+    },
+    "first_appearance": "US #14",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1985-hook",
+    "character": "Hook",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Surgical Engineer"
+      ],
+      "universe": [
+        "Surgical Engineer"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Nissan Diesel KW-30M crane truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-hook-4-/801/",
+        "comic_art": "comic_crane_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Strive for perfection even if others must suffer.",
+      "universe": "Strive for perfection even if others must suffer."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 9,
+      "speed": 3,
+      "endurance": 6,
+      "rank": 4,
+      "courage": 6,
+      "firepower": 5,
+      "skill": 10
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1985-inferno",
+    "character": "Inferno",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Search & Rescue"
+      ],
+      "universe": [
+        "Search & Rescue"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Mitsubishi Fuso F-Series FT fire ladder truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-inferno/462/",
+        "comic_art": "comic_fire_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Where there's smoke, there's me.",
+      "universe": "Where there's smoke, there's me."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 6,
+      "speed": 4,
+      "endurance": 8,
+      "rank": 5,
+      "courage": 9,
+      "firepower": 6,
+      "skill": 6
+    },
+    "first_appearance": "US #67",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1985-jetfire",
+    "character": "Jetfire",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Air Guardian"
+      ],
+      "universe": [
+        "Air Guardian"
+      ]
+    },
+    "subgroup": "Autobot Air Guardian",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "VF-1S Super Valkyrie jet (from Macross)",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-jetfire/97/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Among mysteries of science lies the key to victory.",
+      "universe": "Among the mysteries of science lies the key to victory."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 10,
+      "speed": 10,
+      "endurance": 4,
+      "rank": 10,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 9
+    },
+    "first_appearance": "US #11",
+    "comic_background": "#fff79a"
+  },
+  {
+    "id": "1985-kickback",
+    "character": "Kickback",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Espionage"
+      ],
+      "universe": [
+        "Espionage"
+      ]
+    },
+    "subgroup": "Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Grasshopper or locust",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-kickback/867/",
+        "comic_art": "comic_insect.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Friend is another word for fool.",
+      "universe": "Friend is another word for fool."
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 9,
+      "speed": 4,
+      "endurance": 4,
+      "rank": 7,
+      "courage": 6,
+      "firepower": 5,
+      "skill": 8
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1985-long-haul",
+    "character": "Long Haul",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Transport"
+      ],
+      "universe": [
+        "Transport"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Hitachi DH321 haul truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-long-haul-5-/813/",
+        "comic_art": "comic_haul_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "A battle front is only as good as its supply line.",
+      "universe": "A battle front is only as good as its supply line."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 5,
+      "speed": 2,
+      "endurance": 9,
+      "rank": 4,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 4
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1985-mixmaster",
+    "character": "Mixmaster",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Materials Fabrication"
+      ],
+      "universe": [
+        "Materials Fabrication"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Generic cement mixer truck",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-mixmaster-6-/807/",
+        "comic_art": "comic_mixer_truck.png"
+      }
+    ],
+    "mottos": {
+      "toy": "How strong the steel, how quick the conquest.",
+      "universe": "How strong the steel, how quick the contest."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 6,
+      "speed": 3,
+      "endurance": 8,
+      "rank": 4,
+      "courage": 6,
+      "firepower": 7,
+      "skill": 9
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1985-omega-supreme",
+    "character": "Omega Supreme",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Defense Base"
+      ],
+      "universe": [
+        "Defense Base"
+      ]
+    },
+    "subgroup": "Autobot Defense Base",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "base",
+        "detail": "Rocket launch base",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-bases-omega-supreme/548/"
+      },
+      {
+        "category": "tank",
+        "detail": "Sci-fi tank",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-bases-omega-supreme/548/"
+      }
+    ],
+    "mottos": {
+      "toy": "Unyielding resolve has no conqueror.",
+      "universe": "Unyielding resolve has no conqueror."
+    },
+    "specs": {
+      "strength": 10,
+      "intelligence": 5,
+      "speed": 3,
+      "endurance": 10,
+      "rank": 7,
+      "courage": 10,
+      "firepower": 10,
+      "skill": 6
+    },
+    "first_appearance": "US #19",
+    "comic_background": "#c7eafd"
+  },
+  {
+    "id": "1985-perceptor",
+    "character": "Perceptor",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Scientist"
+      ],
+      "universe": [
+        "Scientist"
+      ]
+    },
+    "subgroup": "Autobot Scientist",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Microscope",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-perceptor/477/",
+        "comic_art": "comic_microscope.png"
+      },
+      {
+        "category": "tank",
+        "detail": "Tank",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-perceptor/477/"
+      }
+    ],
+    "mottos": {
+      "toy": "One's ultimate truth lies in one's molecular structure.",
+      "universe": "One's ultimate truth lies in one's molecular structure."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 10,
+      "speed": 2,
+      "endurance": 7,
+      "rank": 7,
+      "courage": 8,
+      "firepower": 8,
+      "skill": 10
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff66d"
+  },
+  {
+    "id": "1985-powerglide",
+    "character": "Powerglide",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "A-10 Thunderbolt II",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-powerglide/715/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "To stop me, you have to catch me first.",
+      "universe": "To stop me, you have to catch me first."
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 7,
+      "speed": 8,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 6,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#c7eafd"
+  },
+  {
+    "id": "1985-ramjet",
+    "character": "Ramjet",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C jet, modified with delta wings",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-ramjet/743/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "If it flies, crash it!",
+      "universe": "If it flies, crash it."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 5,
+      "speed": 9,
+      "endurance": 9,
+      "rank": 5,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 6
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1985-ransack",
+    "character": "Ransack",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": []
+    },
+    "subgroup": "Deluxe Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Locust",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-ransack/913/"
+      }
+    ],
+    "mottos": {
+      "toy": "The sight of ruin only makes me crave more.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 5,
+      "speed": 3,
+      "endurance": 8,
+      "rank": 5,
+      "courage": 9,
+      "firepower": 9,
+      "skill": 5
+    },
+    "first_appearance": null
+  },
+  {
+    "id": "1985-red-alert",
+    "character": "Red Alert",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Security Director"
+      ],
+      "universe": [
+        "Security Director"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Lamborghini Countach LP500S fire chief car",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-red-alert/492/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Caution can never be overused.",
+      "universe": "Caution can never be overused."
+    },
+    "specs": {
+      "strength": 5,
+      "intelligence": 7,
+      "speed": 3,
+      "endurance": 5,
+      "rank": 7,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 8
+    },
+    "first_appearance": "G2 #4",
+    "comic_background": "#fdbb64"
+  },
+  {
+    "id": "1985-roadbuster",
+    "character": "Roadbuster",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Ground Assault Commander"
+      ],
+      "universe": []
+    },
+    "subgroup": "Autobot Deluxe Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "truck",
+        "detail": "Open-top off-road vehicle",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-deluxe-vehicles-roadbuster/578/"
+      }
+    ],
+    "mottos": {
+      "toy": "War is a dirty business... and I'm as dirty as they come.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 7,
+      "speed": 5,
+      "endurance": 9,
+      "rank": 8,
+      "courage": 10,
+      "firepower": 6,
+      "skill": 7
+    },
+    "first_appearance": null
+  },
+  {
+    "id": "1985-scavenger",
+    "character": "Scavenger",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Mining & Salvage"
+      ],
+      "universe": [
+        "Mining & Salvage"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Generic excavator",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-scavenger-2-/819/",
+        "comic_art": "comic_excavator.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Everything is worth something, even me.",
+      "universe": "Everything is worth something, even me."
+    },
+    "specs": {
+      "strength": 7,
+      "intelligence": 2,
+      "speed": 3,
+      "endurance": 6,
+      "rank": 4,
+      "courage": 9,
+      "firepower": 6,
+      "skill": 7
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#ffcf8d"
+  },
+  {
+    "id": "1985-scrapper",
+    "character": "Scrapper",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Construction Engineer"
+      ],
+      "universe": [
+        "Construction Engineer"
+      ]
+    },
+    "subgroup": "Constructicons",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "construction",
+        "detail": "Generic front-end loader",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-scrapper-3-/825/",
+        "comic_art": "comic_loader.png"
+      }
+    ],
+    "mottos": {
+      "toy": "My work is a monument to - and of - my enemies.",
+      "universe": "My work is a monument to - and of - my enemies."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 8,
+      "speed": 4,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 5,
+      "firepower": 3,
+      "skill": 9
+    },
+    "first_appearance": "US #10",
+    "comic_background": "#ffcf8d"
+  },
+  {
+    "id": "1985-seaspray",
+    "character": "Seaspray",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Naval Defense"
+      ],
+      "universe": [
+        "Naval Defense"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "watercraft",
+        "detail": "Generic cargo hovercraft",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-seaspray/719/",
+        "comic_art": "comic_hovercraft.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Be unyielding as the ocean waves and your enemies shall fall.",
+      "universe": "Be unyielding as the ocean waves and your enemies shall fall."
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 8,
+      "speed": 6,
+      "endurance": 6,
+      "rank": 6,
+      "courage": 10,
+      "firepower": 6,
+      "skill": 7
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#d0c08f"
+  },
+  {
+    "id": "1985-shockwave",
+    "character": "Shockwave",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Military Operations Commander"
+      ],
+      "universe": [
+        "Military Operations Commander"
+      ]
+    },
+    "subgroup": "Decepticon Military Operations Commander",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "object",
+        "detail": "Laser pistol",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-other-shockwave/781/",
+        "comic_art": "comic_pistol.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Clarity of thought before rashness of action.",
+      "universe": "Clarity of thought before rashness of action."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 10,
+      "speed": 7,
+      "endurance": 7,
+      "rank": 9,
+      "courage": 9,
+      "firepower": 9,
+      "skill": 9
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#ffcf8d"
+  },
+  {
+    "id": "1985-shrapnel",
+    "character": "Shrapnel",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Electronic Warfare"
+      ],
+      "universe": [
+        "Electronic Warfare"
+      ]
+    },
+    "subgroup": "Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Stag beetle",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-shrapnel/878/",
+        "comic_art": "comic_insect.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Control electricity and you control the world.",
+      "universe": "Control electricity and you control the world."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 6,
+      "speed": 4,
+      "endurance": 7,
+      "rank": 6,
+      "courage": 6,
+      "firepower": 8,
+      "skill": 9
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1985-skids",
+    "character": "Skids",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Theoretician"
+      ],
+      "universe": [
+        "Theoretician"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Honda City Turbo",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-skids/519/",
+        "comic_art": "comic_van.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Deep down, we are more like than unlike humans.",
+      "universe": "Deep down, we are more like than unlike humans."
+    },
+    "specs": {
+      "strength": 4,
+      "intelligence": 9,
+      "speed": 5,
+      "endurance": 6,
+      "rank": 8,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 7
+    },
+    "first_appearance": "US #14",
+    "comic_background": "#fece7c"
+  },
+  {
+    "id": "1985-slag",
+    "character": "Slag",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Flamethrower"
+      ],
+      "universe": [
+        "Flamethrower"
+      ]
+    },
+    "subgroup": "Dinobots",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Triceratops",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-slag/616/",
+        "comic_art": "comic_dinosaur.png"
+      }
+    ],
+    "mottos": {
+      "toy": "I have no need for friends, even less for enemies.",
+      "universe": "I have no need for friends, even less for enemies."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 4,
+      "speed": 3,
+      "endurance": 9,
+      "rank": 4,
+      "courage": 7,
+      "firepower": 8,
+      "skill": 7
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#f59ac3"
+  },
+  {
+    "id": "1985-sludge",
+    "character": "Sludge",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Jungle Warrior",
+        "Demolitions"
+      ],
+      "universe": [
+        "Jungle Warrior",
+        "Demolitions"
+      ]
+    },
+    "subgroup": "Dinobots",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Apatosaurus (Brontosaurus)",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-sludge/630/",
+        "comic_art": "comic_dinosaur.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Stomp your enemy, crush him under your feet.",
+      "universe": "Stomp your enemy, crush him under your feet."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 3,
+      "speed": 2,
+      "endurance": 10,
+      "rank": 4,
+      "courage": 9,
+      "firepower": 1,
+      "skill": 5
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1985-smokescreen",
+    "character": "Smokescreen",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Diversionary Tactician"
+      ],
+      "universe": [
+        "Diversionary Tactician"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "Datsun 280ZX Turbo IMSA race car",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-smokescreen/505/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "A look can be deceiving; a touch can be lethal.",
+      "universe": "A look can be deceiving; a touch can be lethal."
+    },
+    "specs": {
+      "strength": 4,
+      "intelligence": 9,
+      "speed": 7,
+      "endurance": 6,
+      "rank": 6,
+      "courage": 8,
+      "firepower": 7,
+      "skill": 9
+    },
+    "first_appearance": "US #14",
+    "comic_background": "#f9965b"
+  },
+  {
+    "id": "1985-snarl",
+    "character": "Snarl",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Desert Warrior"
+      ],
+      "universe": [
+        "Desert Warrior"
+      ]
+    },
+    "subgroup": "Dinobots",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Stegosaurus",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-snarl/644/",
+        "comic_art": "comic_dinosaur.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Only in war is there happiness.",
+      "universe": "Only in war is there happiness."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 6,
+      "speed": 3,
+      "endurance": 9,
+      "rank": 4,
+      "courage": 8,
+      "firepower": 1,
+      "skill": 4
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#abe1fb"
+  },
+  {
+    "id": "1985-swoop",
+    "character": "Swoop",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Dinobot Bombardier"
+      ],
+      "universe": [
+        "Bombardier"
+      ]
+    },
+    "subgroup": "Dinobots",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Pteranodon",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-dinobots-swoop/658/",
+        "comic_art": "comic_dinosaur.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Fear can hit targets unreachable to bullets.",
+      "universe": "Fear can hit targets unreachable to bullets."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 6,
+      "speed": 8,
+      "endurance": 9,
+      "rank": 5,
+      "courage": 7,
+      "firepower": 7,
+      "skill": 7
+    },
+    "first_appearance": "US #4",
+    "comic_background": "#fff685"
+  },
+  {
+    "id": "1985-thrust",
+    "character": "Thrust",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Decepticon Planes",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "F-15C jet, modified with VTOL fans",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-thrust/761/",
+        "comic_art": "comic_jet.png"
+      }
+    ],
+    "mottos": {
+      "toy": "My engines' roar is my enemies' song of doom!",
+      "universe": "My engines' roar is my enemies' song of doom!"
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 6,
+      "speed": 9,
+      "endurance": 6,
+      "rank": 5,
+      "courage": 4,
+      "firepower": 8,
+      "skill": 7
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff685"
+  },
+  {
+    "id": "1985-topspin",
+    "character": "Topspin",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Land & Sea Assault"
+      ],
+      "universe": [
+        "Land & Sea Assault"
+      ]
+    },
+    "subgroup": "Jumpstarters",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "Cybertronian jet",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-jumpstarters-topspin/685/",
+        "comic_art": "comic_vehicle.png"
+      }
+    ],
+    "mottos": {
+      "toy": "The thrill is in the journey.",
+      "universe": "The thrill is in the journey."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 6,
+      "speed": 8,
+      "endurance": 5,
+      "rank": 6,
+      "courage": 10,
+      "firepower": 9,
+      "skill": 8
+    },
+    "first_appearance": null,
+    "comic_background": "#ffca08"
+  },
+  {
+    "id": "1985-tracks",
+    "character": "Tracks",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Cars",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "car",
+        "detail": "1982 Chevrolet Corvette C3",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-tracks/533/",
+        "comic_art": "comic_car.png"
+      }
+    ],
+    "mottos": {
+      "toy": "Looking good is what life is all about.",
+      "universe": "Looking good is what life is all about."
+    },
+    "specs": {
+      "strength": 6,
+      "intelligence": 6,
+      "speed": 7,
+      "endurance": 8,
+      "rank": 5,
+      "courage": 6,
+      "firepower": 8,
+      "skill": 8
+    },
+    "first_appearance": "US #14",
+    "comic_background": "#a49375"
+  },
+  {
+    "id": "1985-twin-twist",
+    "character": "Twin Twist",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Demolitions"
+      ],
+      "universe": [
+        "Demolitions"
+      ]
+    },
+    "subgroup": "Jumpstarters",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "tank",
+        "detail": "Cybertronian drill tank",
+        "source": "collectors-guide",
+        "comic_art": "comic_drill_tank.png"
+      }
+    ],
+    "mottos": {
+      "toy": "War is wherever I want it to be.",
+      "universe": "War is wherever I want it to be."
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 4,
+      "speed": 7,
+      "endurance": 7,
+      "rank": 5,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 6
+    },
+    "first_appearance": null,
+    "comic_background": "#f8c0d9"
+  },
+  {
+    "id": "1985-venom",
+    "character": "Venom",
+    "year": 1985,
+    "factions": [
+      "Decepticon"
+    ],
+    "functions": {
+      "toy": [
+        "Psychological Warfare"
+      ],
+      "universe": []
+    },
+    "subgroup": "Deluxe Insecticons",
+    "tags": [
+      "insecticon"
+    ],
+    "alt_modes": [
+      {
+        "category": "beast",
+        "detail": "Cicada",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-venom/925/"
+      }
+    ],
+    "mottos": {
+      "toy": "Friends are more dangerous than enemies.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 3,
+      "intelligence": 9,
+      "speed": 3,
+      "endurance": 6,
+      "rank": 8,
+      "courage": 9,
+      "firepower": 8,
+      "skill": 8
+    },
+    "first_appearance": null
+  },
+  {
+    "id": "1985-warpath",
+    "character": "Warpath",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Warrior"
+      ],
+      "universe": [
+        "Warrior"
+      ]
+    },
+    "subgroup": "Autobot Mini Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "tank",
+        "detail": "M551 Sheridan tank",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-mini-vehicles-warpath/723/",
+        "comic_art": "comic_tank.png"
+      }
+    ],
+    "mottos": {
+      "toy": "A good shot is worth more than a good intention.",
+      "universe": "A good shot is worth more than a good intention."
+    },
+    "specs": {
+      "strength": 9,
+      "intelligence": 5,
+      "speed": 2,
+      "endurance": 8,
+      "rank": 5,
+      "courage": 9,
+      "firepower": 7,
+      "skill": 10
+    },
+    "first_appearance": "US #17",
+    "comic_background": "#fff66d"
+  },
+  {
+    "id": "1985-whirl",
+    "character": "Whirl",
+    "year": 1985,
+    "factions": [
+      "Autobot"
+    ],
+    "functions": {
+      "toy": [
+        "Aerial Assault"
+      ],
+      "universe": []
+    },
+    "subgroup": "Autobot Deluxe Vehicles",
+    "tags": [],
+    "alt_modes": [
+      {
+        "category": "aircraft",
+        "detail": "Fictional attack helicopter resembling an AH-1 Cobra",
+        "source": "transformerland",
+        "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-deluxe-vehicles-whirl/602/"
+      }
+    ],
+    "mottos": {
+      "toy": "If used logically, madness makes a great weapon.",
+      "universe": null
+    },
+    "specs": {
+      "strength": 8,
+      "intelligence": 8,
+      "speed": 8,
+      "endurance": 8,
+      "rank": 6,
+      "courage": 9,
+      "firepower": 8,
+      "skill": 8
+    },
+    "first_appearance": null
+  }
+]

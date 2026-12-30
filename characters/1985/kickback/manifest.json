@@ -1,0 +1,45 @@
+{
+  "id": "1985-kickback",
+  "character": "Kickback",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Espionage"
+    ],
+    "universe": [
+      "Espionage"
+    ]
+  },
+  "subgroup": "Insecticons",
+  "tags": [
+    "insecticon"
+  ],
+  "alt_modes": [
+    {
+      "category": "beast",
+      "detail": "Grasshopper or locust",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-insecticons-kickback/867/",
+      "comic_art": "comic_insect.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Friend is another word for fool.",
+    "universe": "Friend is another word for fool."
+  },
+  "specs": {
+    "strength": 3,
+    "intelligence": 9,
+    "speed": 4,
+    "endurance": 4,
+    "rank": 7,
+    "courage": 6,
+    "firepower": 5,
+    "skill": 8
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#f8c0d9"
+}

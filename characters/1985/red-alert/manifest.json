@@ -1,0 +1,43 @@
+{
+  "id": "1985-red-alert",
+  "character": "Red Alert",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Security Director"
+    ],
+    "universe": [
+      "Security Director"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Lamborghini Countach LP500S fire chief car",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-red-alert/492/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Caution can never be overused.",
+    "universe": "Caution can never be overused."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 7,
+    "speed": 3,
+    "endurance": 5,
+    "rank": 7,
+    "courage": 7,
+    "firepower": 7,
+    "skill": 8
+  },
+  "first_appearance": "G2 #4",
+  "comic_background": "#fdbb64"
+}

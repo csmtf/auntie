@@ -1,0 +1,44 @@
+{
+  "id": "1984-jazz",
+  "character": "Jazz",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Special Operations Agent"
+    ],
+    "universe": [
+      "Special Operations",
+      "Saboteur"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "Porsche 935 Turbo",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-jazz/84/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Do it with style or don't bother doing it.",
+    "universe": "Do it with style or don't bother doing it."
+  },
+  "specs": {
+    "strength": 5,
+    "intelligence": 9,
+    "speed": 7,
+    "endurance": 7,
+    "rank": 8,
+    "courage": 9,
+    "firepower": 5,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

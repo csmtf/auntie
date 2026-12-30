@@ -1,0 +1,43 @@
+{
+  "id": "1984-ratchet",
+  "character": "Ratchet",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Medic"
+    ],
+    "universe": [
+      "Medic"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Nissan Cherry Vanette C120 ambulance",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-ratchet/191/",
+      "comic_art": "comic_ambulance.png"
+    }
+  ],
+  "mottos": {
+    "toy": "You break it, I'll remake it.",
+    "universe": "You break it, I'll remake it."
+  },
+  "specs": {
+    "strength": 4,
+    "intelligence": 8,
+    "speed": 4,
+    "endurance": 5,
+    "rank": 7,
+    "courage": 8,
+    "firepower": 3,
+    "skill": 10
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

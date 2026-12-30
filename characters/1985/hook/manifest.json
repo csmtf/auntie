@@ -1,0 +1,43 @@
+{
+  "id": "1985-hook",
+  "character": "Hook",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Surgical Engineer"
+    ],
+    "universe": [
+      "Surgical Engineer"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "construction",
+      "detail": "Nissan Diesel KW-30M crane truck",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-combiners-constructicons-devastator-g1-hook-4-/801/",
+      "comic_art": "comic_crane_truck.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Strive for perfection even if others must suffer.",
+    "universe": "Strive for perfection even if others must suffer."
+  },
+  "specs": {
+    "strength": 8,
+    "intelligence": 9,
+    "speed": 3,
+    "endurance": 6,
+    "rank": 4,
+    "courage": 6,
+    "firepower": 5,
+    "skill": 10
+  },
+  "first_appearance": "US #10",
+  "comic_background": "#ffca08"
+}

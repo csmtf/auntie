@@ -1,0 +1,43 @@
+{
+  "id": "1985-dirge",
+  "character": "Dirge",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Decepticon Planes",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "aircraft",
+      "detail": "F-15C jet, modified with cropped delta wings",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-decepticon-jets-dirge/727/",
+      "comic_art": "comic_jet.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Fear is the element that unites all losers.",
+    "universe": "Fear is the element that unites all losers."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 8,
+    "speed": 8,
+    "endurance": 6,
+    "rank": 5,
+    "courage": 4,
+    "firepower": 8,
+    "skill": 9
+  },
+  "first_appearance": "US #17",
+  "comic_background": "#fff54e"
+}

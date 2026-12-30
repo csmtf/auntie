@@ -1,0 +1,45 @@
+{
+  "id": "1984-megatron",
+  "character": "Megatron",
+  "year": 1984,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Leader"
+    ],
+    "universe": [
+      "Decepticon Leader"
+    ]
+  },
+  "subgroup": "Decepticon Leader",
+  "tags": [
+    "leader"
+  ],
+  "alt_modes": [
+    {
+      "category": "object",
+      "detail": "Walther P38 pistol",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-leaders-megatron/289/",
+      "comic_art": "comic_pistol.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Peace through tyranny.",
+    "universe": "Everything is fodder."
+  },
+  "specs": {
+    "strength": 10,
+    "intelligence": 10,
+    "speed": 4,
+    "endurance": 8,
+    "rank": 10,
+    "courage": 9,
+    "firepower": 10,
+    "skill": 9
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#f8c0d9"
+}

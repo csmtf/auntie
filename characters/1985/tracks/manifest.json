@@ -1,0 +1,43 @@
+{
+  "id": "1985-tracks",
+  "character": "Tracks",
+  "year": 1985,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "car",
+      "detail": "1982 Chevrolet Corvette C3",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-tracks/533/",
+      "comic_art": "comic_car.png"
+    }
+  ],
+  "mottos": {
+    "toy": "Looking good is what life is all about.",
+    "universe": "Looking good is what life is all about."
+  },
+  "specs": {
+    "strength": 6,
+    "intelligence": 6,
+    "speed": 7,
+    "endurance": 8,
+    "rank": 5,
+    "courage": 6,
+    "firepower": 8,
+    "skill": 8
+  },
+  "first_appearance": "US #14",
+  "comic_background": "#a49375"
+}

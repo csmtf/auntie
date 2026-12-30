@@ -1,0 +1,43 @@
+{
+  "id": "1984-ironhide",
+  "character": "Ironhide",
+  "year": 1984,
+  "factions": [
+    "Autobot"
+  ],
+  "functions": {
+    "toy": [
+      "Security"
+    ],
+    "universe": [
+      "Security"
+    ]
+  },
+  "subgroup": "Autobot Cars",
+  "tags": [],
+  "alt_modes": [
+    {
+      "category": "truck",
+      "detail": "Nissan Cherry Vanette C120 van",
+      "source": "transformerland",
+      "url": "https://www.transformerland.com/wiki/toy-info/transformers-g1-autobot-cars-ironhide/71/",
+      "comic_art": "comic_van.png"
+    }
+  ],
+  "mottos": {
+    "toy": "High tech circuitry is no replacement for guts.",
+    "universe": "High tech circuitry is no replacement for guts."
+  },
+  "specs": {
+    "strength": 7,
+    "intelligence": 7,
+    "speed": 3,
+    "endurance": 9,
+    "rank": 7,
+    "courage": 10,
+    "firepower": 7,
+    "skill": 7
+  },
+  "first_appearance": "US #1",
+  "comic_background": "#fff79a"
+}

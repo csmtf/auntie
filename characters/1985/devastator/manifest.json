@@ -1,0 +1,63 @@
+{
+  "id": "1985-devastator",
+  "character": "Devastator",
+  "year": 1985,
+  "factions": [
+    "Decepticon"
+  ],
+  "functions": {
+    "toy": [
+      "Warrior"
+    ],
+    "universe": [
+      "Warrior"
+    ]
+  },
+  "subgroup": "Constructicons",
+  "tags": [
+    "combiner"
+  ],
+  "alt_modes": [],
+  "mottos": {
+    "toy": "Thinking and winning do not mix.",
+    "universe": "Thinking and winning do not mix."
+  },
+  "specs": {
+    "strength": 10,
+    "intelligence": 2,
+    "speed": 1,
+    "endurance": 9,
+    "rank": 6,
+    "courage": 10,
+    "firepower": 8,
+    "skill": 4
+  },
+  "components": [
+    {
+      "id": "1985-hook",
+      "part": "shoulders and head"
+    },
+    {
+      "id": "1985-long-haul",
+      "part": "torso"
+    },
+    {
+      "id": "1985-scavenger",
+      "part": "right arm"
+    },
+    {
+      "id": "1985-bonecrusher",
+      "part": "left arm"
+    },
+    {
+      "id": "1985-scrapper",
+      "part": "right leg and part of torso"
+    },
+    {
+      "id": "1985-mixmaster",
+      "part": "left leg"
+    }
+  ],
+  "first_appearance": "US #10",
+  "comic_background": "#ffc466"
+}
