@@ -19,13 +19,9 @@ Currently has 73 characters, each with their tech specs, bios, box art and, when
 | `art/` | Web copies of the art |
 | `index.json` | Every manifest in one file, made by `build_index.py` |
 
-After changing a manifest, run `python3 build_index.py`.
-
-`make_art.py` makes the pictures in `art/`. The full-size originals are not included here.
-
 ## Sources
 
-- **Box art and card scans:** [Botch the Crab](https://botchthecrab.com/)
+- **Box art:** [Botch the Crab](https://botchthecrab.com/)
 - **Long bios and first appearances:** [NTFA Who's Who in the Transformers Universe](https://www.ntfa.net/universe/english/index.php)
 - **Tech specs and short bios:** [NTFA Toy Tech Specs](https://www.ntfa.net/ntfa/techspecs/index.php)
 - **Comic art:** Marvel's *Transformers Universe*
@@ -34,6 +30,6 @@ After changing a manifest, run `python3 build_index.py`.
 
 ## Credits
 
-Made by CyberstormSM, with help from Claude AI on code.
+Made by CyberstormSM, with help from Claude AI on code and README.
 
 An unofficial fan project, not affiliated with Hasbro or Marvel. Transformers and all related characters, art and text belong to Hasbro and their respective owners.
