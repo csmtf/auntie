@@ -1701,11 +1701,11 @@
     "components": [
       {
         "id": "1985-hook",
-        "part": "shoulders and head"
+        "part": "upper body"
       },
       {
         "id": "1985-long-haul",
-        "part": "torso"
+        "part": "lower body"
       },
       {
         "id": "1985-scavenger",
@@ -1717,7 +1717,7 @@
       },
       {
         "id": "1985-scrapper",
-        "part": "right leg and part of torso"
+        "part": "right leg"
       },
       {
         "id": "1985-mixmaster",
